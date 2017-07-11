@@ -14,6 +14,8 @@ Each of these steps is further expanded upon below.
 ## Quantification of regional values
 Generate volume and cortical thickness values
 
+**JLF Volumes**
+
 Scripts: The final output for the JLF volume values were produced by the following scripts:
 1. /data/joy/BBL/studies/reward/processedData/struct_pipeline/QA/prepareDataValues.sh
 * This is the top level script which should be called to produce all of the output.
@@ -30,7 +32,7 @@ Output:
 
 /data/joy/BBL/studies/reward/processedData/struct_pipeline/QA/antsCT/n324_jlfAntsCTIntersectionCt_20170629.csv
 
-ANTsCT Values
+**ANTsCT Values**
 
 Brief: CT values were produced for the JLF atlas and merged into a final csv using n324_prepAntsCTJLFOutput.R.
 
