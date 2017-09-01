@@ -2,11 +2,20 @@
 
 Brief: Regional data derived from various pipelines (detailed here) went through various QA steps. These involved:
 
-1. Quantification of regional values and correlation values
-2. Distribution-based flagging of regional quantified measures from pipeline output
-3. Manual review of flagged images from #3
+1. Create of the AntsCT-JLF Intersection Image
+2. Quantification of regional values and correlation values
+3. Distribution-based flagging of regional quantified measures from pipeline output
+4. Manual review of flagged images from #3
 
 Each of these steps is further expanded upon below.
+
+## AntsCT-JLF Intersection Image ##
+
+Brief: Creates a union of JLF and CT GM Mask.
+
+Script: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/n477_createUnionJLFAndCTGMMask.sh
+
+Example output: /data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/100088/20130501x7944/jlf/100088_20130501x7944_jlfLabelsANTsCTIntersection.nii.gz
 
 ## Quantification of regional values and correlation values
 Generate volume and cortical thickness values
@@ -15,7 +24,7 @@ Generate volume and cortical thickness values
 
 Scripts: All of these scripts live in /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts. The final output for the JLF volume values were produced by the following scripts:
 1. /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/prepareDataValues.sh
-* This is the top level script which should be called to produce all of the output.
+    * This is the top level script which should be called to produce all of the output.
 
 2. prepSubjFields.R: This script is called from within prepareDataValues.sh and creates the proper bblid and scanid fields.
 
@@ -24,8 +33,6 @@ Scripts: All of these scripts live in /data/joy/BBL/projects/rewardAnalysisRepro
 4. prepCtHeader.R: This script is called within prepareDataValues.sh and creates the ANTsCT segmentation column names.
 
 5. combineAllVolVals.R: This script is called within prepareDataValues.sh and combines the QA variables and writes the proper output.
-* this script will need to be modified based on your project: change number of subjects, edit paths
-* reward-specific script: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/combineAllVolVals.R
 
 Output:
 
