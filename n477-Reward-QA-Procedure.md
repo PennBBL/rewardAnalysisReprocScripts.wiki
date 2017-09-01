@@ -24,6 +24,8 @@ Scripts: All of these scripts live in /data/joy/BBL/projects/rewardAnalysisRepro
 4. prepCtHeader.R: This script is called within prepareDataValues.sh and creates the ANTsCT segmentation column names.
 
 5. combineAllVolVals.R: This script is called within prepareDataValues.sh and combines the QA variables and writes the proper output.
+* this script will need to be modified based on your project: change number of subjects, edit paths
+* reward-specific script: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/combineAllVolVals.R
 
 Output:
 
