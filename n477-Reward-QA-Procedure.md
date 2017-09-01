@@ -2,22 +2,19 @@
 
 Brief: Regional data derived from various pipelines (detailed here) went through various QA steps. These involved:
 
-1. Manual, independent rating of raw images
-2. Quantification of regional values
-3. Distribution-based flagging of regional quantified measures from pipeline output
-4. Manual review of flagged images from #3
+1. Quantification of regional values and correlation values
+2. Distribution-based flagging of regional quantified measures from pipeline output
+3. Manual review of flagged images from #3
 
 Each of these steps is further expanded upon below.
 
-## Manual rating of raw images
-
-## Quantification of regional values
+## Quantification of regional values and correlation values
 Generate volume and cortical thickness values
 
 **JLF Volumes**
 
-Scripts: The final output for the JLF volume values were produced by the following scripts:
-1. /data/joy/BBL/studies/reward/processedData/struct_pipeline/QA/prepareDataValues.sh
+Scripts: All of these scripts live in /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts. The final output for the JLF volume values were produced by the following scripts:
+1. /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/prepareDataValues.sh
 * This is the top level script which should be called to produce all of the output.
 
 2. prepSubjFields.R: This script is called from within prepareDataValues.sh and creates the proper bblid and scanid fields.
@@ -30,17 +27,57 @@ Scripts: The final output for the JLF volume values were produced by the followi
 
 Output:
 
-/data/joy/BBL/studies/reward/processedData/struct_pipeline/QA/antsCT/n324_jlfAntsCTIntersectionCt_20170629.csv
+/data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_jlfAntsCTIntersectionCt_20170629.csv
 
 **ANTsCT Values**
 
-Brief: CT values were produced for the JLF atlas and merged into a final csv using n324_prepAntsCTJLFOutput.R.
+Brief: CT values were produced for the JLF atlas and merged into a final csv using n477_prepAntsCTJLFOutput.R.
 
-Output: The n324 CT values can be found here on chead:
+Output: The n477 CT values can be found here on chead:
 
-/data/joy/BBL/studies/reward/processedData/struct_pipeline/QA/antsCT/n324_jlfAntsCTIntersectionCt_20170629.csv
+/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/n477_jlfAntsCTIntersectionCt_20170629.csv
+
+**Correlation Values**
+
+Brief: Correlation values were concatenated from $bblid_$datexscanid_quality.csv files that are produced from the pipeline.
+
+Script: /data/joy/BBL/applications/xcpEngine/utils/qualityWrapper
+* this script is called from the command line
+* example call: $XCPEDIR/qualityWrapper -d </path/to/your/design/file.dsn> -S 3
+* this scripts creates the output in the same place that your design file products its output
+
+Output: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_norm.csv
 
 ## Distribution-based flagging of quantified measures from pipeline output
-[QA Script](https://github.com/PennBBL/pncReproc2015Scripts/blob/master/n1601QAT1/monstrum/overallQAJLF.R)
+
+Script: /data/joy/BBL/projects/rewardAnalysisReproc/qa/scripts/overallQAJLF.R
+
+Input measures: JLFVol, JLF_CT, CTVol, normCrossCorr
+* JLFVol: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_jlfAntsCTIntersectionVol_20170721.csv
+* JLF_CT: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/jlfAntsValuesCT.csv
+* CTVol: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_ctVol20170721.csv
+* normCrossCorr: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_norm.csv
+
+Output: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_reward_QAFlags_Structural_final.csv
+
+## FreeSurfer Euler Values
+
+Brief: FreeSurfer was run on all subjects using the scripts freesurfer_grid_submission.sh and surf2grid.sh.
+
+FreeSurfer directory home: 
+
+Script: 
+
+Output:
 
 ## Manual review of flagged images from #3
+
+Brief: Visual inspection of subjects flagged in the distribution-based quantified measures. 
+
+1. For this procedure, refer to /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_reward_QAFlags_Structural_final.csv (column: ManualFlag).
+
+2. Look at the flagged image for each subject with a "1" in the finalFlag column. 
+
+    Ex: As subject 13128/20100305x2957 was flagged for JLFVolROIFlag, JLFVolLateralFlag, JLFCTROIFlag, JLFCTLateralFlag in the n477_reward_QAFlags_Structural_final.csv file, inspect their JLF, CT, and JLF_CT images. Subjects with abnormal images should be excluded.
+
+    Ex command to open images:  fslview /data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/13128/20100305x2957/jlf/13128_20100305x2957_Labels.nii.gz
