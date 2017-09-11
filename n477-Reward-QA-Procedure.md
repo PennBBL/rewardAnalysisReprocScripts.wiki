@@ -88,5 +88,3 @@ Brief: Visual inspection of subjects flagged in the distribution-based quantifie
 2. Look at the flagged image for each subject with a "1" in the finalFlag column. 
 
     Ex: As subject 13128/20100305x2957 was flagged for JLFVolROIFlag, JLFVolLateralFlag, JLFCTROIFlag, JLFCTLateralFlag in the n477_reward_QAFlags_Structural_final.csv file, inspect their JLF, CT, and JLF_CT images. Subjects with abnormal images should be excluded.
-
-    Ex command to open images:  fslview /data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/13128/20100305x2957/jlf/13128_20100305x2957_Labels.nii.gz
