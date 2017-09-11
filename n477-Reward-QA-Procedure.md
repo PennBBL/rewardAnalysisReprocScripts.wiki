@@ -73,9 +73,9 @@ Output: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_reward_QAFlag
 
 Brief: FreeSurfer was run on all subjects using the scripts freesurfer_grid_submission.sh and surf2grid.sh.
 
-FreeSurfer directory home: 
+FreeSurfer directory home: /data/joy/BBL/studies/reward/processedData/structural/freesurfer53
 
-Script: 
+Script: /data/joy/BBL/projects/rewardAnalysisReproc/qa/scripts/cnrEulerCalc.sh
 
 Output:
 
