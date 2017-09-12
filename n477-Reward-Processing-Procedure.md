@@ -1,7 +1,7 @@
 # Reward Processing Wiki
 
 ## General Overview
-This wiki outlines the general structural processing of the 477 reward subjects.
+This wiki outlines the general structural processing of the 477 reward subjects. All subjects were run via the XCP Engine.
 
 ## Cortical Thickness
 
