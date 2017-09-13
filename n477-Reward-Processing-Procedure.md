@@ -1,79 +1,37 @@
 # Reward Processing Wiki
 
 ## General Overview
-This wiki outlines the general structural processing of the 477 reward subjects. 
+This wiki outlines the general structural processing of the 477 reward subjects. All subjects were run using both the XCP Engine and FreeSurfer. 
 
-## Cortical Thickness
+Subjects were run in four cohorts: /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv
 
-Brief: Cortical thickness aims to find the respective voxel's distance from the white matter boundary for every cortical gray matter voxel. This was performed on the CFN cluster for the reward data using ANTs' cortical thickness pipeline. The methods and theory behind the cortical thickness pipeline are detailed in [this paper](https://www.ncbi.nlm.nih.gov/pubmed/19150502). In order to perform the cortical thickness analysis, the BBL used a several scripts; these include scripts from within ants, and wrappers written specifically for BBL implementation, as well as a set of scripts to perform post processing. Find details of these scripts below. Note that these scripts will likely be consolidated for future implementations.
+## XCP Engine
+Steps:
+1. antsCT
+2. GMD
+3. JLF
+4. Roiquant
+5. Norm
+6. strucQA
 
-####ANTs Scripts:
+## AntsCT
 
-All of the following ants scripts came from [ANTs version 34df70fc04dc5ba7436a267908da817fc8a12d15](https://github.com/PennBBL/pncReproc2015Scripts/blob/master/antsCT/version.txt). These scripts can be found here on the cfn cluster:
+For a comprehensive overview of antsCT, refer to [this page](https://github.com/PennBBL/pncReproc2015Scripts/wiki/PNC-T1-Processing-with-ANTs).
 
-/data/joy/BBL/applications/ants_20151007/bin/
+Ants path: /data/joy/BBL/applications/ants_20151007/bin
 
-An explanation of these scripts can be found below.
+Inputs
+```
+Template: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz
+Template mask: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMask.nii.gz
+Template priors: /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/prior00%d.nii.gz
+Template non-extracted: /data/joy/BBL/studies/reward/templateCohort/template/templateTarg/template.nii.gz
+Template mask dil.: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMaskDil.nii.gz
+```
 
-The ants cortical thickness pipeline involves various steps. All of these are performed within the [ANTs Cortical Thickness pipeline](https://github.com/ANTsX/ANTs/blob/master/Scripts/antsCorticalThickness.sh). A brief of the steps can be found below:
+AntsCT output for reward can be found here:
 
-[Bias Field Correction](https://www.ncbi.nlm.nih.gov/pubmed/20378467)
-Bias field correction is used to adjust for any field inhomogeneities that exist during the acquisition of the subject's structural image. This is performed using ants' N4 bias field correction tool.
-
-[Brain Extraction](https://github.com/ANTsX/ANTs/blob/master/Scripts/antsBrainExtraction.sh)
-Brain extraction is used in order to get a more accurate segmentation of the input anatomical image. Following bias field correction, images are brain extracted by registering a brain extraction template into the subject's structural space. This gives a rough extraction, the extraction is refined by performing tissue classification using ants' atropos tool, and dilating the masks from a 3-class tissue segmentation.
-
-Brain n-tissue segmentation
-A 6-class (1.Cortical GM, 2. WM, 3. Subcortical GM, 4. CSF, 5. BrainStem, 6. Cerebellum) tissue segmentation is performed in order to identify the cortical areas of the brain. This is performed by registering the template used, which in our case was the reward template, and its respective priors. Segmentation is again performed using ants' atropos tool, using the template priors warped into subject space.
-
-Cortical thickness
-Cortical thickness is computed using ants' antsJointFusion command. antsJointFusion uses the DiReCT (diffeomorphic registration based cortical thickness) method, which is again detailed in [this paper](https://www.ncbi.nlm.nih.gov/pubmed/19150502).
-
-### BBL Specific Ants CT Pipeline Execution Scripts
-
-Execution of the ants cortical thickness pipeline was performed by the scripts which can be found both here and by following the link below on chead:
-
-/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/antsCT/
-
-Scripts below are ordered in the hierarchy in which they are called, one being the highest.
-
-antsCT_call.sh
-This script was used to wrap up the individual ants ct calls. Execution of this script can be performed by calling:
-antsCT_call.sh </path/to/your/cohort.csv> <# of people submitting script> <your index/# of people submitting script>
-
-</path/to/your/cohort.csv> is a csv containing 3 columns; these columns are bblid,scanid,dateid <# of people submitting script> is an integer representing the total number of people the ants ct job submission will be split apart of, jobs were split across multiple analysts in order to submit a larger volume of CT pipelines in a parallel method due to chead's job submission limits.
-is a value ranging from 1 - # of people submitting script, it indicates which portion of the cohort file you will be submitting to the grid.
-
-antsCT_sge.sh
-This script is called from within the antsCT_call.sh command and it submits the ants ct shell pipeline to the sge grid. The antsCT call is detailed below:
-/data/joy/BBL/applications/ants_20151007/bin/antsCorticalThickness.sh \
--d 3 \
--a ${input} \
--e /data/joy/BBL/studies/pnc/template/template.nii.gz \
--m /data/joy/BBL/studies/pnc/template/templateMask.nii.gz \
--f /data/joy/BBL/studies/pnc/template/templateMaskDil.nii.gz \
--p /data/joy/BBL/studies/pnc/template/priors/prior_00%d.nii.gz \
--w 0.2 \
--t /data/joy/BBL/studies/pnc/template/pnc_template_brain.nii.gz \
--o /data/joy/BBL/projects/pncReproc2015/antsCT/${bblid}/${dovisit}x${scanid}/
-
-Flags Explanation:
--d: Is the dimensionality of the input image.
--a: This is the input raw image, these images can be found by following the path below:
-/data/joy/BBL/studies/pnc/rawData/<bblid>/<datexscanid>/mprage/<bblid>_<datexscanid>_t1.nii.gz
--e: This is the non brain extracted template image, creation is detailed here
--m: Template brain extraction mask
--f: Template dilated brain extraction mask
--p: Template 6 class tissue priors
--w: Template prior weighting to use
--t: Brain extracted template
--o: Output file root
-
-### Outputs
-
-Output for the BBL's implementation of the ants CT pipeline can be found here:
-
-/data/joy/BBL/studies/reward/processedData/structural/antsCT/<bblid>/<datexscanid>
+/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/bblid/datexscanid/antsCT
 
 Contents of subject's specific time point processing can be found below:
 
@@ -104,55 +62,28 @@ TemplateToSubject1GenericAffine.mat : Affine transform from template space into 
 ANTs CT Post Proc Scripts: producing voxelwise GMD, regional GMD, and regional CT values
 ```
 
-Post-processing of the ANTsCT output was required in order to perform several tasks that are not done as part of the standard ANTsCT pipeline. This tasks span both operations for cortical thickness and gray matter density (GMD).
+## GMD 
 
-A. Cortical thickness. The post-processing script produces summary regional CT values and also creation of lower-resolution (2mm isotropic) template-space CT maps.
+GMD output for reward can be found here: /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/bblid/datexscanid/gmd
 
-B. Gray matter density. Gray matter density are the values resulting from a soft (probabilistic) segmentation of an image. A soft segmentation is the result of segmenting an image into n tissue classes. The summation for a voxels soft tissue class across the n segmentations will equal 1. So in summary gray matter density is the confidence of the segmentation technique that the voxel belongs to the specific tissue class of interest. Here, to calculate GMD, we used Atropos, included in ANTs. This was performed on the brain extracted images from the output of the ants CT pipeline, using a set post processing scripts which can be found on the repo here, these scripts can also be found on chead by following the link found below.
+## JLF
 
-These actions were performed by a hierarchy of scripts which are detailed below, 1 indicates the highest level script submitted. All of these can be found here in the repo, and also by following the link on chead found below:
+JLF output for reward can be found here: /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/bblid/datexscanid/jlf
 
-/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/antsCT/
+* Five subjects failed to run JLF and were re-submitted: /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort_missing.csv.
 
-submitWrapper.sh
-This script is used to submit an array job for all of the ants CT post processing jobs required to run given the input subject csv. The cohort list is a csv with 3 columns, these columns are the bblid, scanid, and the dateid. This script can be submitted by running what can be found below:
-/bin/bash submitWrapper.sh
+## Roiquant
 
-runCombineWrapper.sh
-This scripts is called from within the submitWrapper.sh script and is used to wrap up the post processing script call. It should not be called from outside of the submitWrapper.sh script.
+Parc file: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/example.parc
 
-antsCTPostProcAndGMD.sh
-This script is used to produce the regional CT summary values, a downsampled normalized CT image, as well as both voxelwise and regional GMD values. It uses a template free method for GMD production by intializing a 3 tissue class segmentation using k-means clustering, and then refines the segmentation in two iterative segmentation steps using the prior maps derived from the previous segmentations. Regional summary values for GMD and CT are calculated according to the parcellation or atlas provided. Details for how to call the script and input explanation can be found below
+Roiquant output for reward can be found here: /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/bblid/datexscanid/roiquant
 
-antsCTPostProcAndGMD.sh -d /data/joy/BBL/studies/pnc/processedData/structural/antsCorticalThickness/
--o atropos3class.nii.gz
--p /data/joy/BBL/studies/pnc/processedData/structural/jlf/<bblid>/<datexscanid>/<bblid>_<datexscanid>_jlfLabels.nii.gz
--P JLF
--t /data/joy/BBL/studies/pnc/template/pnc_template_brain.nii.gz
+## Norm
 
-Flags Explanation:
--d: This is the path to the subject's antsCT output directory
--o: This is the output image name root
--p: This is a path to the subject's parcellation for which to compute the CT values over
--P: This is the name of the directory that the CT values will be stored in
--t: The brain extracted template used for the ants CT pipeline
+Norm template: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz
 
-### Outputs
+Norm output for reward can be found here: /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/bblid/datexscanid/norm
 
-Images for the output of the ants CT post processing script can be found in the same location as the output of the ants CT pipeline
+## strucQA
 
-Contents of subject-level processing output are enumerated below:
-
-```
-atropos3class_norm.nii.gz : A normalized brain extracted and bias field corrected subject image
-atropos3class_seg.nii.gz : The hard 3 class segmentation from the output of ants' Atropos command
-atropos3class_prob01.nii.gz : The image's soft segmentation of the CSF area
-atropos3class_prob02.nii.gz : The image's soft segmentation of the GM area
-atropos3class_prob03.nii.gz : The image's soft segmentation of the WM area
-atropos3class_prob02SubjToTemp.nii.gz : The image's GMD image in template space
-subjectToTemplateJacobian.nii.gz : The transformation between the subject's brain extracted and bias field corrected image and the PNC template
-atropos3class_prob02SubjToTempVolumeModulated.nii.gz : The output from the multiplication of the GMD image in template space and the subject to template jacobian image.
-atropos3class_seg_GmMask.nii.gz : The subject's isolated GM hard segmentation
-atropos3class_prob02_IsolatedGM.nii.gz : The output of the subject's GM soft segmentation multiplied the subject's hard GM segmentation
-atropos3class_prob02SubjToTemp2mm.nii.gz : The subject's GM soft segmentation in down sampled template space.
-```
+strucQA output for reward can be found here: /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/bblid/datexscanid/strucQA
