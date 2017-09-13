@@ -73,7 +73,7 @@ Output: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_reward_QAFlag
 
 Brief: FreeSurfer was run on all subjects using the scripts freesurfer_grid_submission.sh and surf2grid.sh. Euler values (as well as car values) can be pulled from this output via the cnrEulerCalc.sh script.
 
-Process: A Euler threshold of -197 was set by manually reviewing subject images. Those with Euler numbers lower than -197 were manually reviewed for exclusion.
+Process: A Euler threshold of -197 was set by manually reviewing subjects' raw images. Those with Euler numbers lower than -197 were manually reviewed for exclusion.
 
 FreeSurfer directory home: /data/joy/BBL/studies/reward/processedData/structural/freesurfer53
 
