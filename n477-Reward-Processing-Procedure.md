@@ -44,6 +44,7 @@ strucQA output for reward can be found here: /data/joy/BBL/studies/reward/proces
 
 ## FreeSurfer
 
+For a comprehensive overview of FreeSurfer processing, refer to [this page](https://github.com/PennBBL/pncReproc2015Scripts/wiki/FreeSurfer-v5.3-CFN-Processing-Pipeline-Overview).
 Output: /data/joy/BBL/studies/reward/processedData/structural/freesurfer53
 
 Some subjects had already been run using FreeSurfer on monstrum. These subjects were copied over to the reward freesurfer53 directory.
@@ -53,12 +54,3 @@ The remainder of subjects were run using FreeSurfer on chead. Both the these scr
 
 * surf2grid.sh: wrapper script that specifies the subjects to be run using FreeSurfer 
 * freesurfer_grid_submission.sh: script submitted by the wrapper script that runs FreeSurfer on the subjects given by the wrapper script 
-
-Requires:
-
-* FreeSurfer output directory (SUBJECTS_DIR)
-* * export SUBJECTS_DIR="/data/joy/BBL/studies/pnc/processedData/structural/freesurfer53"
-List of subjects (slist) (in the form of a wildcard ls statement in the subjects directory)
-slist=$(ls -d /data/joy/BBL/studies/pnc/rawData/*/*x*)
-MPRAGE nifti (infile)
-infile=ls -d /data/joy/BBL/studies/reward/rawData/$subjid/t1/nifti/*t1.nii.gz
