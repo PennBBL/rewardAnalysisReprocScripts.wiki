@@ -45,6 +45,7 @@ strucQA output for reward can be found here: /data/joy/BBL/studies/reward/proces
 ## FreeSurfer
 
 For a comprehensive overview of FreeSurfer processing, refer to [this page](https://github.com/PennBBL/pncReproc2015Scripts/wiki/FreeSurfer-v5.3-CFN-Processing-Pipeline-Overview).
+
 Output: /data/joy/BBL/studies/reward/processedData/structural/freesurfer53
 
 Some subjects had already been run using FreeSurfer on monstrum. These subjects were copied over to the reward freesurfer53 directory.
