@@ -1,7 +1,7 @@
 # Reward Processing Wiki
 
 ## General Overview
-This wiki outlines the general structural processing of the 477 reward subjects. All subjects were run via the XCP Engine.
+This wiki outlines the general structural processing of the 477 reward subjects. 
 
 ## Cortical Thickness
 
@@ -73,10 +73,11 @@ Flags Explanation:
 
 Output for the BBL's implementation of the ants CT pipeline can be found here:
 
-/data/joy/BBL/studies/pnc/processedData/structural/antsCorticalThickness/<bblid>/<datexscanid>
+/data/joy/BBL/studies/reward/processedData/structural/antsCT/<bblid>/<datexscanid>
 
 Contents of subject's specific time point processing can be found below:
 
+```
 BrainExtractionMask.nii.gz : A binary voxelwise mask indicating whether each voxel of the structural acquisition represents brain tissue.
 BrainNormalizedToTemplate.nii.gz : The structural image, warped into template space.
 BrainSegmentation0N4.nii.gz : A bias-field corrected version of the structural image. Why it is labelled as "segmentation" is not evident at this time.
@@ -101,6 +102,7 @@ SubjectToTemplateLogJacobian.nii.gz : A voxelwise measure of volume expansion or
 TemplateToSubject0Warp.nii.gz : Diffeomorphic warp transform from template space into the subject's structural space
 TemplateToSubject1GenericAffine.mat : Affine transform from template space into the subject's structural space
 ANTs CT Post Proc Scripts: producing voxelwise GMD, regional GMD, and regional CT values
+```
 
 Post-processing of the ANTsCT output was required in order to perform several tasks that are not done as part of the standard ANTsCT pipeline. This tasks span both operations for cortical thickness and gray matter density (GMD).
 
@@ -141,6 +143,7 @@ Images for the output of the ants CT post processing script can be found in the 
 
 Contents of subject-level processing output are enumerated below:
 
+```
 atropos3class_norm.nii.gz : A normalized brain extracted and bias field corrected subject image
 atropos3class_seg.nii.gz : The hard 3 class segmentation from the output of ants' Atropos command
 atropos3class_prob01.nii.gz : The image's soft segmentation of the CSF area
@@ -152,3 +155,4 @@ atropos3class_prob02SubjToTempVolumeModulated.nii.gz : The output from the multi
 atropos3class_seg_GmMask.nii.gz : The subject's isolated GM hard segmentation
 atropos3class_prob02_IsolatedGM.nii.gz : The output of the subject's GM soft segmentation multiplied the subject's hard GM segmentation
 atropos3class_prob02SubjToTemp2mm.nii.gz : The subject's GM soft segmentation in down sampled template space.
+```
