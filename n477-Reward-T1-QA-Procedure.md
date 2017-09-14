@@ -27,9 +27,7 @@ Script: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/
 
 [add code blocks for all paths]
 
-[need to remove dates from paths]
-
-Example output: /data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/100088/20130501x7944/jlf/100088_20130501x7944_jlfLabelsANTsCTIntersection.nii.gz
+Example output: /data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/100088/*x7944/jlf/100088_*x7944_jlfLabelsANTsCTIntersection.nii.gz
 
 ## Quantification of regional values and correlation values
 Generate volume and cortical thickness values
