@@ -1,6 +1,7 @@
 # Reward QA Process
 
-Final QA csv: /data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_reward_QAFlags_Structural_final.csv
+Final QA csv: 
+```/data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_reward_QAFlags_Structural_final.csv```
 
 Brief: Regional data derived from various pipelines (detailed here) went through various QA steps. These involved:
 
