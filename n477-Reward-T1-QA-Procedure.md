@@ -19,7 +19,7 @@ Brief: QA of "pseudo-raw" data using Euler number (this approximates the manual 
 
 Process: Euler threshold of -197: those with Euler numbers lower than -197 were manually reviewed for exclusion.
 
-FreeSurfer directory home: /data/joy/BBL/studies/reward/processedData/structural/freesurfer53
+FreeSurfer directory home: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/cnrEulerCalc.sh```
 
@@ -32,7 +32,7 @@ Brief: Creates a union of JLF and CT GM Mask.
 
 Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/createUnionJLFAndCTGMMask.sh```
 
-Example output: /data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/100088/*x7944/jlf/100088_*x7944_jlfLabelsANTsCTIntersection.nii.gz
+Example output: ```/data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/100088/*x7944/jlf/100088_*x7944_jlfLabelsANTsCTIntersection.nii.gz```
 
 ## Quantification of regional values and correlation values
 
@@ -40,7 +40,7 @@ Generate volume and cortical thickness values
 
 **JLF Volumes**
 
-Scripts: All of these scripts live in /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1. The final output for the JLF volume values were produced by the following scripts:
+Scripts: All of these scripts live in ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1```. The final output for the JLF volume values were produced by the following scripts:
 
 1. ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/prepareDataValues.sh```
     * This is the top level script which should be called to produce all of the output.
