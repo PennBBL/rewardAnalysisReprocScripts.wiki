@@ -2,34 +2,43 @@
 
 ## Overview
 
-B0 maps were created using BBL-specific scripts for the n477 reward subjects. Images were then visually inspected.
+Distortion correction is applied to images in order to address distortion in areas of the brain near cavities such as the frontal orbital areas. The proximity to the air introduces distortions to the raw images. Applying distortion correction seeks to remove these artefacts. In order to apply the distortion correction a B0 map must first be created, and then the B0 map will be applied to the modality of choice.
 
 B0 output: /data/joy/BBL/studies/reward/processedData/b0mapwT2star
 
 ## B0 Processing
 
 ### Scripts
+
 All B0 outputs were created using these two scripts:
 
 Call B0 script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/runB0Calc.sh```
-* This is a top level script that calls the B0 map creation script and sets parameters for creation.
+* This is a job submission wrapper that calls the B0 map creation script and sets parameters for creation.
+* Prior to calling the dico_b0calc_v4_afgr.sh script, this script carries out three functions:
+    1. Convert the raw T1 to RPI orientation - this is performed with using the forceRPI.sh script, to ensure that both the extracted and raw image are in the correct orientation
+    2. Create the output directory: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star```
+    3. Check for the magnitude and phase dicoms located in ```/data/joy/BBL/studies/reward/rawData/*/*/b0_*```
+
 
 Calculate B0: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/dico_b0calc_v4_afgr.sh```
-* This script is called by runB0Calc.sh to calculate the B0 map.
+* This script is called by runB0Calc.sh to creates the output rps maps for each subject (rps map is a distortion map in radians per seconds). 
+* Requires five inputs: output directory, dicom directory for either magnitude or phase, dicom directory for either magnitude or phase, raw T1 image in RPI orientation, extracted T1 image
 
 ### Outputs
 
 Each subject-specific directory contains the following outputs:
-* bblid_datexscanid_mag1_brain.nii.gz  
-* bblid_datexscanid_mag1.nii.gz     
-* bblid_datexscanid_mag2.nii.gz  
-* bblid_datexscanid_rpsmap.nii.gz  
-* bblid_datexscanid_sortresult.txt
-* bblid_datexscanid_mag1_ln.nii.gz     
-* bblid_datexscanid_mag2_ln.nii.gz  
-* bblid_datexscanid_mask.nii.gz  
-* bblid_datexscanid_shims.txt      
-* bblid_datexscanid_t2star.nii.gz
+```
+   bblid_datexscanid_mag1_brain.nii.gz  
+   bblid_datexscanid_mag1.nii.gz     
+   bblid_datexscanid_mag2.nii.gz  
+   bblid_datexscanid_rpsmap.nii.gz  
+   bblid_datexscanid_sortresult.txt
+   bblid_datexscanid_mag1_ln.nii.gz     
+   bblid_datexscanid_mag2_ln.nii.gz  
+   bblid_datexscanid_mask.nii.gz  
+   bblid_datexscanid_shims.txt      
+   bblid_datexscanid_t2star.nii.gz
+```
 
 ## Visual Inspection
 
