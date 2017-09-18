@@ -1,4 +1,4 @@
-# Reward QA Process
+# T1 QA Process
 
 Final QA csv: 
 ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv```
