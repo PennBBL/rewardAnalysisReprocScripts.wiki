@@ -10,10 +10,11 @@ B0 output: /data/joy/BBL/studies/reward/processedData/b0mapwT2star
 
 ### Scripts
 All B0 outputs were created using these two scripts:
-```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/runB0Calc.sh```
-* This is a top level script that calls the b0 map creation script and sets parameters for creation.
 
-```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/dico_b0calc_v4_afgr.sh```
+Call B0 script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/runB0Calc.sh```
+* This is a top level script that calls the B0 map creation script and sets parameters for creation.
+
+Calculate B0: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/dico_b0calc_v4_afgr.sh```
 * This script is called by runB0Calc.sh to calculate the B0 map.
 
 ### Outputs
