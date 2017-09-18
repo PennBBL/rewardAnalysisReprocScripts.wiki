@@ -17,7 +17,7 @@ Each of these steps is further expanded upon below.
 
 Brief: QA of "pseudo-raw" data using Euler number (this approximates the manual rating of the raw image). FreeSurfer was run on all subjects using the scripts freesurfer_grid_submission.sh and surf2grid.sh. Euler values (as well as cnr values) can be pulled from this output via the cnrEulerCalc.sh script.
 
-Process: Euler threshold of -197: those with Euler numbers lower than -197 were manually reviewed for exclusion. If a subject was flagged via euler number, it has a "1" in the "eulerFlag" column in the final QA csv. Subjects that had a "1" in the "eulerFlag" column were then manually reviewed, as reflected in the "eulerManualflag" column."
+Process: Euler threshold of -197: those with Euler numbers lower than -197 were manually reviewed for exclusion. If a subject was flagged via euler number, it has a "1" in the "eulerFlag" column in the final QA csv. Subjects that had a "1" in the "eulerFlag" column were then manually reviewed, as reflected in the "eulerManualflag" column.
 
 FreeSurfer directory home: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
