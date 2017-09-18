@@ -1,11 +1,11 @@
 # Reward QA Process
 
 Final QA csv: 
-```/data/joy/BBL/projects/rewardAnalysisReproc/qa/output/n477_reward_QAFlags_Structural_final.csv```
+```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv```
 
 Brief: Regional data derived from various pipelines (detailed here) went through various QA steps. These involved:
 
-1. QA of "pseudo-raw" data by euler number
+1. QA of "pseudo-raw" data by Euler number
 2. Create of the AntsCT-JLF Intersection Image
 3. Quantification of regional values and correlation values
 4. Distribution-based flagging of regional quantified measures from pipeline output
@@ -15,22 +15,22 @@ Each of these steps is further expanded upon below.
 
 ## FreeSurfer Euler Values
 
-Brief: QA of "pseudo-raw" data w/ euler number: approximates manual rating of RAW image. FreeSurfer was run on all subjects using the scripts freesurfer_grid_submission.sh and surf2grid.sh. Euler values (as well as cnr values) can be pulled from this output via the cnrEulerCalc.sh script.
+Brief: QA of "pseudo-raw" data w/ Euler number: approximates manual rating of raw image. FreeSurfer was run on all subjects using the scripts freesurfer_grid_submission.sh and surf2grid.sh. Euler values (as well as cnr values) can be pulled from this output via the cnrEulerCalc.sh script.
 
-Process: A Euler threshold of -197 was set by manually reviewing subjects' raw images. Those with Euler numbers lower than -197 were manually reviewed for exclusion.
+Process: Euler threshold of -197: those with Euler numbers lower than -197 were manually reviewed for exclusion.
 
 FreeSurfer directory home: /data/joy/BBL/studies/reward/processedData/structural/freesurfer53
 
-Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/scripts/cnrEulerCalc.sh```
+Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/cnrEulerCalc.sh```
 
-Output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/output/euler_reward.csv```
+Output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/euler_reward.csv```
 
 
 ## AntsCT-JLF Intersection Image ##
 
 Brief: Creates a union of JLF and CT GM Mask.
 
-Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/n477_createUnionJLFAndCTGMMask.sh```
+Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/createUnionJLFAndCTGMMask.sh```
 
 Example output: /data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/100088/*x7944/jlf/100088_*x7944_jlfLabelsANTsCTIntersection.nii.gz
 
@@ -40,7 +40,7 @@ Generate volume and cortical thickness values
 
 **JLF Volumes**
 
-Scripts: All of these scripts live in /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts. The final output for the JLF volume values were produced by the following scripts:
+Scripts: All of these scripts live in /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1. The final output for the JLF volume values were produced by the following scripts:
 
 1. ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/prepareDataValues.sh```
     * This is the top level script which should be called to produce all of the output.
@@ -59,7 +59,7 @@ Output:
 
 **ANTsCT Values**
 
-Brief: CT values were produced for the JLF atlas and merged into a final csv using n477_prepAntsCTJLFOutput.R.
+Brief: CT values were produced for the JLF atlas and merged into a final csv using prepAntsCTJLFOutput.R.
 
 Output: The n477 CT values can be found here on chead:
 
