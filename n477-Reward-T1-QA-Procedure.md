@@ -3,7 +3,7 @@
 Final QA csv: 
 ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv```
 
-Brief: Regional data derived from various pipelines (detailed here) went through various QA steps. These involved:
+Brief: Regional data derived from various pipelines went through various QA steps. These involved:
 
 1. QA of "pseudo-raw" data by Euler number
 2. Creation of the AntsCT-JLF Intersection Image
