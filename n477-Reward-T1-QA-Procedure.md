@@ -6,7 +6,7 @@ Final QA csv:
 Brief: Regional data derived from various pipelines (detailed here) went through various QA steps. These involved:
 
 1. QA of "pseudo-raw" data by Euler number
-2. Create of the AntsCT-JLF Intersection Image
+2. Creation of the AntsCT-JLF Intersection Image
 3. Quantification of regional values and correlation values
 4. Distribution-based flagging of regional quantified measures from pipeline output
 5. Manual review of flagged images
