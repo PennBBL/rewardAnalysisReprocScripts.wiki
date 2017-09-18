@@ -31,3 +31,5 @@ Each subject-specific directory contains the following outputs:
 * bblid_datexscanid_t2star.nii.gz
 
 ## Visual Inspection
+
+Each B0 map was visually inspected via the slicesdir command. Two images (16467/*x5943 and 17794/*x7922) warranted exclusion as evidenced in ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```.
