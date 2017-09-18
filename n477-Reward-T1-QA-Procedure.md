@@ -82,9 +82,9 @@ Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScrip
 
 Input measures: JLFVol, JLF_CT, CTVol, normCrossCorr
 * JLFVol: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsCTIntersectionVol_20170721.csv```
-* JLF_CT: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/jlfAntsValuesCT.csv```
+* JLF_CT: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsValuesCT_20170721.csv```
 * CTVol: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_ctVol20170721.csv```
-* normCrossCorr: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_norm.csv```
+* normCrossCorr: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_norm_20170721.csv```
 
 Output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv```
 
@@ -94,6 +94,8 @@ Brief: Visual inspection of subjects flagged in the distribution-based quantifie
 
 1. For this procedure, refer to ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv``` (column: ManualFlag).
 
-2. Look at the flagged image for each subject with a "1" in the finalFlag column. 
+2. Look at the flagged image for each subject with a non-zero number in the "sumOfFlags" column. 
 
-    Ex: As subject 13128/*x2957 was flagged for JLFVolROIFlag, JLFVolLateralFlag, JLFCTROIFlag, JLFCTLateralFlag in the n477_reward_QAFlags_Structural_final.csv file, inspect their JLF, CT, and JLF_CT images. Subjects with abnormal images should be excluded.
+    Excluded example: As subject 13128/*x2957 was flagged for JLFVolROIFlag, JLFVolLateralFlag, JLFCTROIFlag, JLFCTLateralFlag , and brainMaskFlag, it had a sum of 5 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to exclude, resulting in a "1" "ManualFlag" column and thus in the "t1Exclude column."
+
+    Non-excluded example: As subject 12073/*x2958 was flagged for JJLFVolROIFlag, it had a sum of 1 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to not exclude, resulting in a "0" in the "ManualExclude" column and thus in the "t1Exclude column."
