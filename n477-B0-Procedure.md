@@ -1,8 +1,8 @@
-# B0 Processing and QA
+# B0 Processing and Visual Inspection
 
 ## Overview
 
-B0 maps were created and QA'd using BBL-specific scripts for the n477 reward subjects.
+B0 maps were created using BBL-specific scripts for the n477 reward subjects. Images were then visually inspected.
 
 B0 output: /data/joy/BBL/studies/reward/processedData/b0mapwT2star
 
@@ -30,4 +30,4 @@ Each subject-specific directory contains the following outputs:
 * bblid_datexscanid_shims.txt      
 * bblid_datexscanid_t2star.nii.gz
 
-## QA
+## Visual Inspection
