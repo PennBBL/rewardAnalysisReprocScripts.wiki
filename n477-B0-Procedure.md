@@ -47,3 +47,13 @@ You can refer to examples of these images [here](https://github.com/PennBBL/pncR
 Each B0 map was visually inspected via the slicesdir command. Two images (16467/*x5943 and 17794/*x7922) warranted exclusion as evidenced in ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```.
 
 Exclusion csv: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/b0/n477_reward_QA_b0.csv```
+
+
+## Apply B0 maps to restbold images
+
+B0 maps were applied using the following method:
+
+Scripts: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/applyDicoCorrectWrapper.sh```
+
+applyDicoCorrectWrapper is a script that takes the rps maps (from the output of dico_b0calc_v4_afgr.sh) and applies the distortion correction to the restbold images based on the rps map image.
+
