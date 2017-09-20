@@ -57,3 +57,4 @@ Scripts: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScri
 
 applyDicoCorrectWrapper is a script that takes the rps maps (from the output of dico_b0calc_v4_afgr.sh) and applies the distortion correction to the restbold images based on the rps map image.
 
+Output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico/```
