@@ -4,7 +4,10 @@
 This wiki outlines the general structural processing of the 477 reward subjects. All subjects were run using both the XCP Engine and FreeSurfer. 
 
 ## XCP Engine
-All steps of the XCP Engine (antsCT, GMD, JLF, roiquant, norm, and strucQA) were run on the reward dataset. Each of these steps is expanded upon below. Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```. 
+All modules of the XCP Engine (antsCT, GMD, JLF, roiquant, norm, and strucQA) were run on the reward dataset. Each of these modules is expanded upon below. Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```. 
+
+The XCPEngine was run using the following example command:
+```$XCPEDIR -d /home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn -c /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv -o /data/joy/BBL/studies/reward/processedData/structural/ struct_pipeline/struct_pipeline_201705311006/ -i $TMPDIR -t 1```
 
 ### AntsCT
 
@@ -25,6 +28,8 @@ GMD output for reward can be found here: ```/data/joy/BBL/studies/reward/process
 JLF output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/bblid/datexscanid/jlf```
 
 * Five subjects failed to run JLF and were re-submitted post-hoc: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort_missing.csv```.
+
+* For the five that failed, the xcpEngine also had to be re-run to generate the "JLF_val_corticalThickness.1D" file: ```xcpEngine -d <yourDsnFile> -m c -t```
 
 ### Roiquant
 
