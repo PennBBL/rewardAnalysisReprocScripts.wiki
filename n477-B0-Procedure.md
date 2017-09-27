@@ -55,6 +55,9 @@ B0 maps were applied using the following method:
 
 Scripts: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/applyDicoCorrectWrapper.sh```
 
-applyDicoCorrectWrapper is a script that takes the rps maps (from the output of dico_b0calc_v4_afgr.sh) and applies the distortion correction to the restbold images based on the rps map image.
+applyDicoCorrectWrapper is a script that takes the rps maps (from the output of dico_b0calc_v4_afgr.sh) and applies the distortion correction to the restbold images based on the rps map image. It was run using the following command: ```./applyDicoCorrectWrapper.sh -r /data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/rpsPaths.txt.```
 
 Output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico/```
+* 94028_20140801x9004_dico.nii.gz  
+* 94028_20140801x9004_shiftmap.nii.gz 
+* 94028_20140801x9004_shims.txt
