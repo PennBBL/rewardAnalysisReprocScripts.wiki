@@ -63,3 +63,14 @@ Output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico/```
 * 94028_20140801x9004_shims.txt
 
 Note that subject 16973/*x6418 did not have a restbold nifti and thus does not have output for this set.
+
+
+## XCP Engine Restbold
+
+Restbold data were processed using the following command: ```$XCPEDIR/xcpEngine -d /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/restbold_reward_fc.dsn -c /data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/restbold/n477_restbold_cohort.csv  -o /data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/ -t 1 -m c -i /tmp/accelerator-reward-restbold```
+
+Design file: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/restbold_reward_fc.dsn```
+
+Cohort file: ```/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/restbold/n477_restbold_cohort.csv```
+
+Output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/$bblid/$datexscanid```
