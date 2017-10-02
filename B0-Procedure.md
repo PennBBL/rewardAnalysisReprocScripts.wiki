@@ -4,7 +4,7 @@
 
 Distortion correction is applied to images in order to address distortion in areas of the brain near cavities such as the frontal orbital areas. The proximity to the air introduces distortions to the raw images. Applying distortion correction seeks to remove these artefacts. In order to apply the distortion correction a B0 map must first be created, and then the B0 map will be applied to the modality of choice.
 
-B0 output: /data/joy/BBL/studies/reward/processedData/b0mapwT2star
+B0 output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star```
 
 ## B0 Processing
 
