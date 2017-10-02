@@ -54,6 +54,7 @@ Exclusion csv: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/b0/n477_reward_
 B0 maps were applied using the following method:
 
 Scripts: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/applyDicoCorrectWrapper.sh```
+* Command to run: ```./applyDicoCorrectWrapper.sh -r /data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/rpsPaths.txt```
 
 Required input:
 * Subject list (to RPS images): ```/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/rpsPaths.txt``` 
