@@ -58,7 +58,7 @@ Scripts: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScri
 
 Required input:
 * Subject list (to RPS images): ```/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/rpsPaths.txt``` 
-* Example dicoms: ```/data/joy/BBL/studies/reward/rawData/99949/20140904x9044/restbold/dicom/99949_20140904x9044_restbold_exampleDicom.dcm``` (one for each subject)
+* Example dicoms: ```/data/joy/BBL/studies/reward/rawData/99949/*/restbold/dicom/99949_*x9044_restbold_exampleDicom.dcm``` (one for each subject)
 
 Output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico/```
 * 94028_*x9004_dico.nii.gz  
