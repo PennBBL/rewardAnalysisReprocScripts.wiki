@@ -1,6 +1,5 @@
 **###Construction of a reward sample-specific structural template###**
 
-
 **FINAL OUTPUT IS HERE**
 
 All Template images: /data/joy/BBL/studies/reward/templateCohort/template
@@ -15,48 +14,37 @@ Normalized priors (tissue classes, but not CSF): /data/joy/BBL/studies/reward/te
 
 Normalized priors (CSF via Atropos): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/kmeans/kmeansPosterior01.nii.gz
 
-
 **1) Select template subject sample:**
 
-/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template//selectTemplateSampleV2.R
+/home/asharma/R/monstrum_R/R/RewardHetero2017/ClinicalandQA/BalancedSampleReward032716.R
 
-Associated markdown file is here (executed locally rather than on cluster)
+Subject lists for 120 subjects are here:
 
-/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template//selectTemplateSampleV2.Rmd
+/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohort_041317.csv
 
-PDF output w/ sanity checking is here:
+/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohortVarforPaths_041317.csv 
 
-/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template//selectTemplateSampleV2.pdf
+/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohortFullColumns_041317.csv
 
-Subject lists and demo data for 120 subjects are here:
-
-/data/joy/BBL/projects/pncReproc2015/template/subjectLists
-
-Symlinked images to be used for template are here:
-
-/data/joy/BBL/projects/pncReproc2015/template/images/  
-
-[note that these are symlinked to old /jag structure so probably now are broken]
-
-
-**2) Creating an initial template with buildTemplateParallel**
+**2) Creating an initial un-targeted template with antsMultivariateTemplateConstruction.sh**
 
 Initially ran this without a target, rigid + affine only
 
-//data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/initialTemplate1Btp.sh
+Call: 
 
-Output here:
+/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 1
 
-/data/joy/BBL/projects/pncReproc2015/template/initialTemplate1
+Output here:  
+
+/data/joy/BBL/studies/reward/templateCohort/template/templateInit/
 
 Second iteration using that as a target, default parameters.  [Note that I *should* have padded this initial template before proceeding. But I did not; did that later.]
 
-//data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/initialTemplate2Btp.sh
+/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 2
 
-Output here:
+Output here: 
 
-/data/joy/BBL/projects/pncReproc2015/template/initialTemplate2/
-
+/data/joy/BBL/studies/reward/templateCohort/template/templateTarg
 
 **3) Creating final template with antsJointFusion**
 
