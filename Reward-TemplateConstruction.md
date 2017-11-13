@@ -1,4 +1,4 @@
-**###Construction of a reward sample-specific template###**
+**###Construction Of A Reward Sample-specific Structural Template###**
 
 
 **FINAL OUTPUT IS HERE**
