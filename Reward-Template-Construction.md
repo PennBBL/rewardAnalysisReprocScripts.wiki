@@ -38,7 +38,11 @@ Output here:
 
 /data/joy/BBL/studies/reward/templateCohort/template/templateInit/
 
-Second iteration using that as a target, default parameters.  [Note that I *should* have padded this initial template before proceeding. But I did not; did that later.]
+**3) Creating a targeted template with antsMultivariateTemplateConstruction.sh**
+
+Second iteration using that as a target, default parameters.  [Note that this initial template was padded before proceeding.]
+
+Call: 
 
 /data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 2
 
@@ -46,26 +50,17 @@ Output here:
 
 /data/joy/BBL/studies/reward/templateCohort/template/templateTarg
 
-**3) Creating final template with antsJointFusion**
-
-in this step, take the (already very nice) average image created by antsBuildTemplate parallel and perform joint intensity fusion to make it more even in intensities.  This is slow.  The "target" image here is the second iteration of the btp template.  The "input" or "atlas" images are the warped to template (i.e. "deformedt1") images.   
-
-Also, before doing joint intensity fusion, we need to normalize and pad the images (this is done with imageMath).  One script does all of this:
-
-/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/jifTemplate.sh
-
-Note that antsJointFusion is a bit tempermental and requires a "-g" flag prior to each of the "atlas images"; so input becomes "-g $subj_deformedt1_normalized_padded.nii.gz" for each one.   To handle that, as part of the above script, I write out an intermediate bash script that calls joint intensity fusion, which is submitted to qsub. 
-
-/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/callJif.sh
-
-Look at the scripts for details. Note that you need to set a higher memory limit on qsub than default for this step; here I used 20G to be really safe.
-
-The output used to be here-- /data/joy/BBL/projects/pncReproc2015/template/jifTemplate/jifTemplate_20151021.nii.gz.
-
-
 **4) JLF using OASIS IMAGES TO MAKE PRIORS**
 
 Next step is to make priors; this is done in several stages. 
+
+Call: 
+
+/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 3
+
+Output: 
+
+/data/joy/BBL/studies/reward/templateCohort/template/templatePriors
 
 *A) Joint Label Fusion*
 
@@ -82,7 +77,6 @@ The output of JLF is here:
 /data/joy/BBL/projects/pncReproc2015/template/jlfOasis/
 
 Note however, that the JLF wrapper (i..e, antsJointLabelFusion.sh) in the end calls antsJointFusion (JIF) and failed due to a bug.  Thus I had to call it manually at the last step.  
-
 
 /data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/jointIntensityFusionOasis.sh
 
@@ -128,6 +122,14 @@ This script is a wrapper that passes parameters to a generalised underlying scri
 
 Final normalized priors are here:
 
-/data/joy/BBL/projects/pncReproc2015/template/pncTemplate_20151029/priorsNormFinal
+/data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/
 
 NOTE: prior_001-prior_006 are different tissue classes: 1 = csf; 2 = Cortical GM; 3 = Cortical WM; 4 = DGM; 5 = brain stem; 6 = cerebellum
+
+*D) Resampling to 2mm space (very fast)*
+
+Output:
+
+
+
+*E) Creating maps between template and MNI space*
