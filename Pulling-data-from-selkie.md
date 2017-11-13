@@ -82,6 +82,7 @@ If date-matching numerous procedures a path to a csv file containing the names o
 
 `R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/exmottrait_75.csv" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/dwexmottrait_75.csv" .8 "/import/Users/[YOUR_USERNAME_HERE]/testmeasures.csv" `
 ###**Project-specific Call:** 
+
 A copy of this script is housed on CFN and can be run on the CFN server as well. It can be found at the following path: /data/joy/BBL/projects/rewardAnalysis/rewardAnalysisScripts/summaryScores/ and also has example input csvs and a test output csv.
 
 Reward Project-specific call (includes demographics, reward scales, imaging measures, diagnosis and medications)
