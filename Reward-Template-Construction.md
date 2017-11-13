@@ -128,6 +128,10 @@ NOTE: prior_001-prior_006 are different tissue classes: 1 = csf; 2 = Cortical GM
 
 Output:
 
-
+/data/joy/BBL/studies/reward/templateCohort/template/templateResample
 
 *E) Creating maps between template and MNI space*
+
+Output:
+
+/data/joy/BBL/studies/reward/templateCohort/template/templateTransforms
