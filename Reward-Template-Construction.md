@@ -11,7 +11,9 @@ Template Mask (final): /data/joy/BBL/studies/reward/templateCohort/template/temp
 
 Template Mask (dilated): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMaskDil.nii.gz
 
-Normalized priors: 
+Normalized priors (tissue classes, but not CSF): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm
+
+Normalized priors (CSF via Atropos): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/kmeans/kmeansPosterior01.nii.gz
 
 
 **1) Select template subject sample:**
