@@ -4,13 +4,13 @@
 
 All Template images: /data/joy/BBL/studies/reward/templateCohort/template
 
-Template Brain: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz
+`Template Brain: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz`
 
-Template Mask (final): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMask.nii.gz
+`Template Mask (final): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMask.nii.gz`
 
-Template Mask (dilated): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMaskDil.nii.gz
+`Template Mask (dilated): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMaskDil.nii.gz`
 
-Normalized priors (tissue classes, but not CSF): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm
+`Normalized priors (tissue classes, but not CSF): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm`
 
 Normalized priors (CSF via Atropos): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/kmeans/kmeansPosterior01.nii.gz
 
