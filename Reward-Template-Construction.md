@@ -72,7 +72,7 @@ Note that the "target" is the whole-head image from JIF made above.  The labeled
 
 The output of JLF is here:
 
-`/data/joy/BBL/projects/pncReproc2015/template/jlfOasis/`
+`/data/joy/BBL/studies/reward/templateNewTest/template/templatePriors/labels`
 
 Note however, that the JLF wrapper (i..e, antsJointLabelFusion.sh) in the end calls antsJointFusion (JIF) and failed due to a bug.  Thus I had to call it manually at the last step.  
 
