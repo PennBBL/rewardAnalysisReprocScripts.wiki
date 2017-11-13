@@ -95,7 +95,7 @@ Also, the CSF that comes out of that segmentation is not great (doesn't include 
 
 Script that does all this is here:
 
-`//data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/makePriors.sh`
+`/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/makePriors.sh`
 
 As part of this script I also copied over the template images into this "final" directory
 
