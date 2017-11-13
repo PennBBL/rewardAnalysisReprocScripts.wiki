@@ -20,9 +20,9 @@ All Template images: `/data/joy/BBL/studies/reward/templateCohort/template`
 
 Subject lists for 120 subjects are here:
 
-`/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohort_041317.csv`
-`/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohortVarforPaths_041317.csv`
-`/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohortFullColumns_041317.csv`
+```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohort_041317.csv```
+```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohortVarforPaths_041317.csv```
+```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120_tempCohortFullColumns_041317.csv```
 
 **2) Creating an initial un-targeted template with antsMultivariateTemplateConstruction.sh**
 
