@@ -101,8 +101,8 @@ As part of this script I also copied over the template images into this "final" 
 
 Note that originally the UNNORMALIZED priors (prior1.nii.gz, prior2.nii.gz, etc) lived in this directory, as did the atropos output (in "kmeans") but I later moved them here to reduce confusion.
 
-`/data/joy/BBL/projects/pncReproc2015/template/priorsNoNorm/`
-`/data/joy/BBL/projects/pncReproc2015/template/kmeans/`
+`/data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm`
+`/data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/kmeans`
 
 *C) Normalize priors*
 
