@@ -9,7 +9,9 @@ Template Brain: /data/joy/BBL/studies/reward/templateCohort/template/templateMas
 
 Template Mask (final): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMask.nii.gz
 
-Normalized priors: /data/joy/BBL/projects/pncReproc2015/template/pncTemplate_20151029/priorsNormFinal
+Template Mask (dilated): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMaskDil.nii.gz
+
+Normalized priors: 
 
 
 **1) Select template subject sample:**
