@@ -17,8 +17,10 @@ All Template images: `/data/joy/BBL/studies/reward/templateCohort/template`
 **1) Select template subject sample:**
 
 [would paste in rationale for this proceudre in addition to linking to code]
+[this code should be in github repo]
 
 `/home/asharma/R/monstrum_R/R/RewardHetero2017/ClinicalandQA/BalancedSampleReward032716.R`
+
 
 Subject lists for 120 subjects are here:
 
@@ -29,6 +31,8 @@ Subject lists for 120 subjects are here:
 Initially ran this without a target, rigid + affine only
 
 Call: 
+
+[this code needs to be in repo also]
 
 `/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 1`
 
@@ -97,6 +101,8 @@ Script that does all this is here:
 
 `/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/makePriors.sh`
 
+[cut and paste error? can please check that there are no others?]
+
 As part of this script I also copied over the template images into this "final" directory
 
 `/data/joy/BBL/projects/pncReproc2015/template/pncTemplate_20151029`
@@ -131,6 +137,8 @@ Output:
 `/data/joy/BBL/studies/reward/templateCohort/template/templateResample`
 
 *E) Creating maps between template and MNI space*
+
+[if possible, would include for mapping this to MNI-- if not no worries]
 
 Output:
 
