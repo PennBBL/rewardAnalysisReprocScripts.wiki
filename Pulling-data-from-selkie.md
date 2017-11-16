@@ -82,15 +82,6 @@ If date-matching numerous procedures a path to a csv file containing the names o
 
 `R --file=/import/monstrum/rewardCombined/scripts/redcapAggregate/collapse_redcap_data_across_forms_v3.4.R --slave --args "Wolf Satterthwaite Repository" "1500" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/exmottrait_75.csv" "/import/monstrum/Users/[YOUR_USERNAME_HERE]/dwexmottrait_75.csv" .8 "/import/Users/[YOUR_USERNAME_HERE]/testmeasures.csv" `
 
-###**Project-specific Call:** 
-
-A copy of this script is housed on CFN and can be run on the CFN server as well. It can be found at the following path: /data/joy/BBL/projects/rewardAnalysis/rewardAnalysisScripts/summaryScores/ and also has example input csvs and a test output csv.
-
-Reward Project-specific call (includes demographics, reward scales, imaging measures, diagnosis and medications)
-
-`Rscript /data/joy/BBL/projects/rewardAnalysisOld/rewardAnalysisScripts/summaryScores/collapse_redcap_data_across_forms_v4_test.R "Wolf Satterthwaite Repository" "1095" "/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/bblid_DOS_for_redcap_050117.csv" "/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/redcapClinical_ItemLevel_1095_050117.csv" .6 "demographics" "scanid" "studyenroll" "diagnosis" "medications" "bdi" "bdiold" "rpas" "rsas" "rpasshort" "rsasshort" "bisbas" "bdisummary" "bisbassummary" "rpasshortsummary" "rpasshortcombsummary" "rsasshortsummary" "rsasshortcombsummary" "franken" "frankenadol" "nsrs" "newfranksummary" "bbl1_restbold1_204" "ep2d_bold_mgh" "bbl1_restbold1_124" "mprage_navprotocol"` 
-
-
 ###**Current Data Dictionary:** 
 An excel that contains all of the current procedures in the Wolf Satterthwaite Repository redcap project titled "WolfSat_ProjectDictionary_20160511.xlsx" can be found in the project repository on this github page. A copy also lives in /import/monstrum/rewardCombined/scripts/redcapAggregate/dataDictionary. Examples of input csvs can be found at /import/monstrum/rewardCombined/scripts/redcapAggregate/examples
 
