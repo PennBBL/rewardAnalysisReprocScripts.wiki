@@ -38,3 +38,26 @@ For the following call each variable is defined as:
 * $defName: Output name for the deformation field
 * $ravens: output name for the ravens maps
 * $segname: atropos 3-class segmentation
+
+## Output
+
+Output path: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
+
+The pipeline outputs generates the following:
+
+Tissue specific RAVENS Maps:
+
+${bblid}_${scanid}_RAVENS_1.nii.gz (CSF specific RAVENS Map)
+${bblid}_${scanid}_RAVENS_2.nii.gz (GM specific RAVENS Map)
+${bblid}_${scanid}_RAVENS_3.nii.gz (WM specific RAVENS Map)
+Deformation Field from template to subject space: ${bblid}_${scanid}_deformation_field.nii.gz
+
+Template in subject space: ${bblid}_${scanid}_templateInSubjectSpace.nii.gz
+
+Mean GM values on cortical GM prior thresholded at 0.1: ${bblid}_${scanid}_MeanGM_CT_RAVENS2.txt
+
+## Post-Processing
+
+We resampled the Ravens GM map to 2mm isotropic space using the following script:```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/resample_RavensMaps_2mm.sh```
+
+The output of the pipeline has the suffix ${bblid}_${scanid}_RAVENS_2GM_2mm.nii.gz
