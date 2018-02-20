@@ -28,7 +28,7 @@ sublist=/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/n477_scanid_bbl
 logpath=/data/joy/BBL/projects/rewardAnalysisReproc/qa/ravens/logs
 inpath=/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/
 outpath=/data/joy/BBL/studies/reward/processedData/structural/ravens/
-/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/dramms_chead_que.sh $sublist $logpath $inpath $outpath
+/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/ravens/dramms_chead_que.sh $sublist $logpath $inpath $outpath
 ```
 
 For the following call each variable is defined as:
@@ -47,17 +47,23 @@ The pipeline outputs generates the following:
 
 Tissue specific RAVENS Maps:
 
+```
 ${bblid}_${scanid}_RAVENS_1.nii.gz (CSF specific RAVENS Map)
 ${bblid}_${scanid}_RAVENS_2.nii.gz (GM specific RAVENS Map)
 ${bblid}_${scanid}_RAVENS_3.nii.gz (WM specific RAVENS Map)
 Deformation Field from template to subject space: ${bblid}_${scanid}_deformation_field.nii.gz
+```
 
-Template in subject space: ${bblid}_${scanid}_templateInSubjectSpace.nii.gz
+Template in subject space: ```${bblid}_${scanid}_templateInSubjectSpace.nii.gz```
 
-Mean GM values on cortical GM prior thresholded at 0.1: ${bblid}_${scanid}_MeanGM_CT_RAVENS2.txt
+Mean GM values on cortical GM prior thresholded at 0.1: ```${bblid}_${scanid}_MeanGM_CT_RAVENS2.txt```
 
 ## Post-Processing
 
-We resampled the Ravens GM map to 2mm isotropic space using the following script:```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/resample_RavensMaps_2mm.sh```
+We resampled the Ravens GM map to 2mm isotropic space using the following script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/ravens/resample_RavensMaps_2mm.sh```
 
-The output of the pipeline has the suffix ${bblid}_${scanid}_RAVENS_2GM_2mm.nii.gz
+The output of the pipeline has the suffix ```${bblid}_${scanid}_RAVENS_2GM_2mm.nii.gz```
+
+We also calculated the spatial correlation between the template in subject space and the extracted brain image for QA purposes. 
+* script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/ravens/output_Ravens_MeanGM_CT.sh```
+* output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/ravens/n477_Ravens_MeanCT.csv```
