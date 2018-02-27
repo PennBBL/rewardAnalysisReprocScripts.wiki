@@ -74,6 +74,6 @@ Restbold data were processed using the following command: ```$XCPEDIR/xcpEngine 
 
 Design file: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/restbold_reward_fc.dsn```
 
-Cohort file: ```/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/restbold/n477_restbold_cohort.csv```
+Cohort file: ```/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/restbold/n264_restbold_cohort.csv```
 
 Output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/$bblid/$datexscanid```
