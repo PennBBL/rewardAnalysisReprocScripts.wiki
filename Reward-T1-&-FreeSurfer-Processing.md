@@ -54,7 +54,7 @@ For a comprehensive overview of FreeSurfer processing, refer to [this page](http
 Output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 Some subjects had already been run using FreeSurfer on monstrum. These subjects were copied over to the reward freesurfer53 directory.
-* Subject list: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/logs/n198_needFS.csv```
+* Subject list: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n198_needFS.csv```
 
 The remainder of subjects were run using FreeSurfer on chead. Both the these scripts live in ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1```.
 
