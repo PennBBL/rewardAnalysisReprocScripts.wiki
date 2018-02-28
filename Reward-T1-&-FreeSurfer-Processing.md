@@ -56,7 +56,7 @@ Output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 Some subjects had already been run using FreeSurfer on monstrum. These subjects were copied over to the reward freesurfer53 directory.
 * Subject list: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/logs/n198_needFS.csv```
 
-The remainder of subjects were run using FreeSurfer on chead. Both the these scripts live in ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts```.
+The remainder of subjects were run using FreeSurfer on chead. Both the these scripts live in ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1```.
 
 * surf2grid.sh: wrapper script that specifies the subjects to be run using FreeSurfer 
 * freesurfer_grid_submission.sh: script submitted by the wrapper script that runs FreeSurfer on the subjects given by the wrapper script 
