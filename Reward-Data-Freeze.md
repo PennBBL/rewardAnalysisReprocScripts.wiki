@@ -1,4 +1,4 @@
-## B0 ***
+## Restbold ***
 * [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/B0-Procedure)
 * Total N: 274
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/```
