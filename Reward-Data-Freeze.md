@@ -8,9 +8,6 @@
 * Total N: 263
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico```
 
-***no b0_b (and no b0_a): /data/joy/BBL/studies/reward/rawData/16432/20150630x9641/b0_b/dicom/
-/data/joy/BBL/studies/reward/rawData/17941/20150908x9817/b0_b/dicom/
-
 ## FreeSurfer
 * [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-QA-Procedure)
 * Total N: 477
