@@ -1,24 +1,34 @@
 ## Restbold ***
 * [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/B0-Procedure)
-* Total N: 274
+* Input:
+* Output: 274
+* Post-QA N: 
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/```
 
 ## Dico
 * [Dico wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/B0-Procedure)
-* Total N: 263
+* Input:
+* Output: 263
+* Post-QA N: 
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico```
 
 ## FreeSurfer
 * [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-QA-Procedure)
-* Total N: 477
+* Input:
+* Output: 477
+* Post-QA N: 
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 ## Ravens
 * [Ravens wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Ravens-Pipeline)
-* Total N: 477
+* Input:
+* Output: 477
+* Post-QA N: 
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
 ## T1
 * [T1 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-QA-Procedure)
-* Total N: 477 subjects
+* Input:
+* Output: 477
+* Post-QA N: 
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/```
