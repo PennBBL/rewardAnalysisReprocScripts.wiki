@@ -21,9 +21,9 @@
 
 ## Ravens
 * [Ravens wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Ravens-Pipeline)
-* Input:
+* Input: 477
 * Output: 477
-* Post-QA N: 
+* Post-QA N: 468
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
 ## T1
