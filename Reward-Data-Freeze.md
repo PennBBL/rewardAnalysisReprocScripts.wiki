@@ -14,7 +14,7 @@
 
 ## FreeSurfer
 * [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-QA-Procedure)
-* Input:
+* Input: 477
 * Output: 477
 * Post-QA N: 
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
