@@ -2,7 +2,7 @@
 * [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/B0-Procedure)
 * Input:
 * Output: 274
-* Post-QA N: 
+* Post-QA N: 272
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/```
 
 ## Dico
