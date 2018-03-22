@@ -28,7 +28,7 @@
 
 ## T1
 * [T1 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-QA-Procedure)
-* Input:
+* Input: 477
 * Output: 477
-* Post-QA N: 
+* Post-QA N: 471
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/```
