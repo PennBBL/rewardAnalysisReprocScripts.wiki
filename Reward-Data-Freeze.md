@@ -13,7 +13,7 @@
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico```
 
 ## FreeSurfer
-* [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-QA-Procedure)
+* [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-&-FreeSurfer-Processing)
 * Input: 477
 * Output: 477
 * Post-QA N: 
