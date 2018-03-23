@@ -9,7 +9,7 @@
 * [Dico wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/B0-Procedure)
 * Input: 274
 * Output: 263
-* Post-QA N: 
+* Post-QA N: 263
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico```
 
 ## FreeSurfer
