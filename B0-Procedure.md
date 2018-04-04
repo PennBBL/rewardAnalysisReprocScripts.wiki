@@ -62,9 +62,9 @@ Required input:
 
 Output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico/```
 ```   
-   94028_*x9004_dico.nii.gz  
-   94028_*x9004_shiftmap.nii.gz 
-   94028_*x9004_shims.txt
+   *_dico.nii.gz  
+   *_shiftmap.nii.gz 
+   *_shims.txt
 ```
 
 Note that subject 16973/*x6418 did not have a restbold nifti and thus does not have output for this set.
