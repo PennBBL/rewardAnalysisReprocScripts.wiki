@@ -61,9 +61,11 @@ Required input:
 * Example dicoms: ```/data/joy/BBL/studies/reward/rawData/99949/*/restbold/dicom/99949_*x9044_restbold_exampleDicom.dcm``` (one for each subject)
 
 Output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico/```
-* 94028_*x9004_dico.nii.gz  
-* 94028_*x9004_shiftmap.nii.gz 
-* 94028_*x9004_shims.txt
+```   
+   94028_*x9004_dico.nii.gz  
+   94028_*x9004_shiftmap.nii.gz 
+   94028_*x9004_shims.txt
+```
 
 Note that subject 16973/*x6418 did not have a restbold nifti and thus does not have output for this set.
 
