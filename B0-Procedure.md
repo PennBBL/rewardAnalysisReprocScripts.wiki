@@ -23,6 +23,13 @@ All B0 outputs were created using these two scripts (runB0Calc.sh & dico_b0calc_
 2. Calculate B0: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/dico_b0calc_v4_afgr.sh```
 * This script is called by runB0Calc.sh to creates the output rps maps for each subject (rps map is a distortion map in radians per seconds). 
 * Requires five inputs: output directory, dicom directory for either magnitude or phase, dicom directory for either magnitude or phase, raw T1 image in RPI orientation, extracted T1 image
+```
+dico_b0calc_v4_afgr.sh  		
+/data/joy/BBL/studies/reward/processedData/b0mapwT2star	
+/data/joy/BBL/studies/reward/rawData/*/*/b0_* 		 		
+/data/joy/BBL/studies/reward/rawData/*/*/t1/nifti/*_t1.nii.gz		
+/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/*/*/antsCT/*_ExtractedBrain0N4.nii.gz
+```
 
 ### Outputs
 
