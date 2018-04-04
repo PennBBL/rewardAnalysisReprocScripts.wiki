@@ -10,9 +10,9 @@ B0 output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star```
 
 ### Scripts
 
-All B0 outputs were created using these two scripts:
+All B0 outputs were created using these two scripts (runB0Calc.sh & dico_b0calc_v4_afgr.sh):
 
-Call B0 script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/runB0Calc.sh```
+1. Call B0 script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/runB0Calc.sh```
 * This is a job submission wrapper that calls the B0 map creation script and sets parameters for creation.
 * Prior to calling the dico_b0calc_v4_afgr.sh script, this script carries out three functions:
     1. Convert the raw T1 to RPI orientation - this is performed with using the forceRPI.sh script, to ensure that both the extracted and raw image are in the correct orientation
@@ -20,7 +20,7 @@ Call B0 script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisRep
     3. Check for the magnitude and phase dicoms located in ```/data/joy/BBL/studies/reward/rawData/*/*/b0_*```
 
 
-Calculate B0: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/dico_b0calc_v4_afgr.sh```
+2. Calculate B0: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/dico_b0calc_v4_afgr.sh```
 * This script is called by runB0Calc.sh to creates the output rps maps for each subject (rps map is a distortion map in radians per seconds). 
 * Requires five inputs: output directory, dicom directory for either magnitude or phase, dicom directory for either magnitude or phase, raw T1 image in RPI orientation, extracted T1 image
 
