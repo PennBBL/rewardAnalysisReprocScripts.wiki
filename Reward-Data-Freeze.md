@@ -6,7 +6,7 @@
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/```
 
 ## Dico
-* [Dico wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/B0-Procedure)
+* [Dico wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
 * Input: 274
 * Output: 263
 * Post-QA N: 263
