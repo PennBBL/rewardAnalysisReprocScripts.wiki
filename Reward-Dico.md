@@ -1,16 +1,16 @@
-# B0 Processing and Visual Inspection
+# Processing and Visual Inspection
 
 ## Overview
 
 Distortion correction is applied to images in order to address distortion in areas of the brain near cavities such as the frontal orbital areas. The proximity to the air introduces distortions to the raw images. Applying distortion correction seeks to remove these artefacts. In order to apply the distortion correction a B0 map must first be created, and then the B0 map will be applied to the modality of choice.
 
-B0 output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star```
+Output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star```
 
-## B0 Processing
+## Processing
 
 ### Scripts
 
-All B0 outputs were created using these two scripts (runB0Calc.sh & dico_b0calc_v4_afgr.sh):
+All outputs were created using these two scripts (runB0Calc.sh & dico_b0calc_v4_afgr.sh):
 
 1. Call B0 script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/runB0Calc.sh```
 * This is a job submission wrapper that calls the B0 map creation script and sets parameters for creation.
