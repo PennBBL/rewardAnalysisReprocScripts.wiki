@@ -1,5 +1,5 @@
 ## Restbold ***
-* [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/B0-Procedure)
+* [Restbold wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-resting-BOLD)
 * Input:
 * Output: 274
 * Post-QA N: 272
