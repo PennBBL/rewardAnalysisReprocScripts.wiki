@@ -1,6 +1,6 @@
 ## Processing: XCP Engine Restbold
 
-Using the XCP Engine for restbold: Use of the XCP Engine requires a design file, a cohort file, and a specified output. More information on each of these components is listed below.
+Overview: The XCP Pipeline was used to process resting BOLD images for the reward dataset. Use of the XCP Engine requires a design file, a cohort file, and a specified output. More information on each of these components is listed below.
 
 Restbold data were processed using the following command: 
 
