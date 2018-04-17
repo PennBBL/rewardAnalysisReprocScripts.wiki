@@ -5,6 +5,13 @@
 * Post-QA N: 272
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/```
 
+## B0/T2*
+* [Dico wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
+* Input: 477
+* Output: 274 (! missing dicoms, currently looking)
+* Post-QA N: NA
+* Processed output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star/```
+
 ## Dico
 * [Dico wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
 * Input: 274
