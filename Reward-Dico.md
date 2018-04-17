@@ -6,7 +6,7 @@ General Overview: Distortion correction is applied to images in order to address
 
 Output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star```
 
-*** this currently only has 274 completed subjects due to missing dicoms. currently looking.
+*** this currently only has 274 completed subjects due to dicoms not being fully downloaded in the past. currently working to download remainder.
 
 ## Processing
 
