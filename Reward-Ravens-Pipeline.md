@@ -6,7 +6,7 @@ RAVENS maps provide voxewlise estimates of volume, akin to VBM. Maps were genera
 
 In order to generate our RAVENS maps we used the following:
 
-1. Reward Template in 1mm
+1. Reward Template in 1mm: ```/data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz```
 2. ExtractedBrain0N4.nii.gz : The bias field-corrected image containing only brain voxels. 
 3. ${bblid}_${datexscanid}_segmentationImage.nii.gz : 3 class segmentation from the output of the XCP gmd module 
 
@@ -34,7 +34,7 @@ outpath=/data/joy/BBL/studies/reward/processedData/structural/ravens/
 For the following call each variable is defined as:
 
 * $mprage : Points to our subject specific extracted brain
-* $pncTemplate: Points to the PNC template
+* $rewardTemplate: Points to the Reward template
 * $defName: Output name for the deformation field
 * $ravens: output name for the ravens maps
 * $segname: atropos 3-class segmentation
