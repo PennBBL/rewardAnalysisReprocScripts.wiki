@@ -28,7 +28,7 @@ for s in $subjects; do ID=$(echo $s|cut -d '/' -f8); TP=$(echo $s|cut -d '/' -f9
 
 **Design File**
 
-A Design File is used to define the input and output path, as well as to modify which sub pipelines should be processed and which ones should be skipped. An example of a design file is listed below.
+A design file is used to define the input and output path, as well as to modify which sub pipelines should be processed and which ones should be skipped. An example of a design file is listed below.
 
 Design File:
 
