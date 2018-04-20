@@ -15,7 +15,7 @@ Some subjects had already been run using FreeSurfer on monstrum. These subjects 
 
 ### Processing 
 
-The remainder of subjects were run using FreeSurfer on chead. Both the these scripts live in ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1```.
+The remainder of subjects were run using FreeSurfer on chead. Both the these scripts live in ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer```.
 
 * surf2grid.sh: wrapper script that specifies the subjects to be run using FreeSurfer 
 * freesurfer_grid_submission.sh: script submitted by the wrapper script that runs FreeSurfer on the subjects given by the wrapper script 
