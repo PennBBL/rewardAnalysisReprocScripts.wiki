@@ -64,12 +64,16 @@ Template in subject space: ```${bblid}_${scanid}_templateInSubjectSpace.nii.gz``
 
 Mean GM values on cortical GM prior thresholded at 0.1: ```${bblid}_${scanid}_MeanGM_CT_RAVENS2.txt```
 
-## Post-Processing
+## Post-Processing 
 
 We resampled the Ravens GM map to 2mm isotropic space using the following script: [resampling script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/resample_RavensMaps_2mm.sh)
 
 The output of the pipeline has the suffix ```${bblid}_${scanid}_RAVENS_2GM_2mm.nii.gz```
 
+## QA
+
 We also calculated the spatial correlation between the template in subject space and the extracted brain image for QA purposes. 
 * script: [spatial corr code](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/output_Ravens_MeanGM_CT.sh)
 * output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/ravens/n477_Ravens_MeanCT.csv```
+
+This [script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/generateQA_Ravens_meanCT.R) was then used to assess outliers, resulting in the exclusion of 9 subjects. Final N = 468.
