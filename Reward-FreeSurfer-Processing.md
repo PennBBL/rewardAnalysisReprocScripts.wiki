@@ -37,7 +37,7 @@ The remainder of subjects were run using FreeSurfer on chead. Both the these scr
 
 4. Checks that the subject/timepoint specific output directory (surfpath) is empty. If not, moves on to the next subject.
 
-5. If the surfpath is empty, then the raw MPRAGE nifti (infile), subject specific (not timepoint specific) output directory (SUBJECTS_DIR), and subject/timepoint specific subject id (subjid) are passed to the next script (/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/freesurfer/freesurfer_grid_submission.sh) to run on the grid.
+5. If the surfpath is empty, then the raw MPRAGE nifti (infile), subject specific (not timepoint specific) output directory (SUBJECTS_DIR), and subject/timepoint specific subject id (subjid) are passed to the next script (freesurfer_grid_submission.sh) to run on the grid.
 
 ```
 qsub -V -e $logs -o $logs -q all.q -S /bin/bash /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer/freesurfer_grid_submission.sh $infile $SUBJECTS_DIR $subjid
