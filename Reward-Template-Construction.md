@@ -19,7 +19,7 @@ All Template images: `/data/joy/BBL/studies/reward/templateCohort/template`
 [would paste in rationale for this proceudre in addition to linking to code]
 [this code should be in github repo]
 
-`/home/asharma/R/monstrum_R/R/RewardHetero2017/ClinicalandQA/BalancedSampleReward032716.R`
+`/home/asharma/R/monstrum_R/R/RewardStruc2017/DataQA/BalancedSampleReward032716.R`
 
 
 Subject lists for 120 subjects are here:
