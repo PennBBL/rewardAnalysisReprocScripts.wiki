@@ -12,6 +12,8 @@ In order to generate our RAVENS maps we used the following:
 
 ## Scripts
 
+Code: [Generate RAVENs Maps](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/dramms_chead_que.sh)
+
 The script to generate the RAVENS maps has the following inputs and submits individual DRAMMS jobs to the queue.
 
 Inputs:
@@ -30,6 +32,10 @@ inpath=/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201
 outpath=/data/joy/BBL/studies/reward/processedData/structural/ravens/
 /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/ravens/dramms_chead_que.sh $sublist $logpath $inpath $outpath
 ```
+
+Each individual DRAMMS calls looks like this:
+
+```/data/joy/BBL/applications/dramms/bin/dramms -S $mprage -T $pncTemplate -D $defName -R $ravens -l 1,2,3 -L $segname```
 
 For the following call each variable is defined as:
 
@@ -60,10 +66,10 @@ Mean GM values on cortical GM prior thresholded at 0.1: ```${bblid}_${scanid}_Me
 
 ## Post-Processing
 
-We resampled the Ravens GM map to 2mm isotropic space using the following script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/ravens/resample_RavensMaps_2mm.sh```
+We resampled the Ravens GM map to 2mm isotropic space using the following script: [resampling script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/resample_RavensMaps_2mm.sh)
 
 The output of the pipeline has the suffix ```${bblid}_${scanid}_RAVENS_2GM_2mm.nii.gz```
 
 We also calculated the spatial correlation between the template in subject space and the extracted brain image for QA purposes. 
-* script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/ravens/output_Ravens_MeanGM_CT.sh```
+* script: [spatial corr code](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/output_Ravens_MeanGM_CT.sh)
 * output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/ravens/n477_Ravens_MeanCT.csv```
