@@ -24,7 +24,7 @@ The remainder of subjects were run using FreeSurfer on chead. Both the these scr
 
 * FreeSurfer output directory: ```SUBJECTS_DIR="/data/joy/BBL/studies/reward/processedData/structural/freesurfer53"```
 * List of subjects: ```slist=$(cat /data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/n198_needFS.csv)```
-* MPRAGE nifti (infile): ```infile=`ls -d /data/joy/BBL/studies/reward/rawData/$subjid/t1/nifti/*t1.nii.gz````
+* MPRAGE nifti (infile): ``` infile=`ls -d /data/joy/BBL/studies/reward/rawData/$subjid/t1/nifti/*t1.nii.gz` ```
 * Full path to log files: ```logs="/data/joy/BBL/projects/rewardAnalysisReproc/qa/freesurfer/logs/"```
 
 **Steps**:
