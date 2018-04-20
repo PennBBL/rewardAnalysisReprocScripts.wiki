@@ -1,6 +1,6 @@
 ## FreeSurfer
 
-## General Overview 
+### General Overview 
 
 This wiki outlines the FreeSurfer processing of the 477 reward subjects. All subjects were processed using FreeSurfer v5.3.
 
