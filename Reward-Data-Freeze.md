@@ -1,10 +1,3 @@
-## Restbold ***
-* [Restbold wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-resting-BOLD)
-* Input:
-* Output: 274
-* Post-QA N: 272
-* Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/```
-
 ## B0/T2*
 * [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
 * Input: 274 (! missing dicoms, currently looking)
@@ -32,6 +25,13 @@
 * Output: 477
 * Post-QA N: 468
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
+
+## Restbold ***
+* [Restbold wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-resting-BOLD)
+* Input:
+* Output: 274
+* Post-QA N: 272
+* Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/restbold_201709/```
 
 ## T1
 * [T1 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-ANTs-Processing)
