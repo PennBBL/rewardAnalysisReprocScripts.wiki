@@ -16,11 +16,11 @@ Example command (to run XCP):
 
 **Cohorts**
 
-A cohort file lists all of the subjects of interest that will run through the structural pipeline as a group. This csv consists of three columns which consist of bblids, datexscanids, and path to raw T1 MPRAGE Images. The path to the cohort files is the command used to create a cohort file are listed here.
+A cohort file lists all of the subjects of interest that will run through the structural pipeline as a group. This csv consists of three columns: bblids, datexscanids, and path to raw T1 MPRAGE Images. The path to the cohort files is the command used to create a cohort file are listed here. 
 
 Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```. 
 
-Call: 
+Create cohort file: 
 ```
 subjects=/data/joy/BBL/studies/reward/rawData/*/*/t1/nifti/*.nii.gz
 for s in $subjects; do ID=$(echo $s|cut -d '/' -f8); TP=$(echo $s|cut -d '/' -f9); echo $ID,$TP,$s>> exampleCohort.csv; done
@@ -28,7 +28,7 @@ for s in $subjects; do ID=$(echo $s|cut -d '/' -f8); TP=$(echo $s|cut -d '/' -f9
 
 **Design File**
 
-A design file is used to define the input and output path, as well as to modify which sub pipelines should be processed and which ones should be skipped. An example of a design file is listed below.
+A design file is used to define the input and output path, as well as to set which sub-pipelines should be processed vs skipped. An example of a design file is listed below.
 
 Design File:
 
