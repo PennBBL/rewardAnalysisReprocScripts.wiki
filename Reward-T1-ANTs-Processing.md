@@ -7,12 +7,12 @@ This wiki outlines the general structural processing of the 477 reward subjects.
 
 Example command (to run XCP): 
 
-```$XCPEDIR -d /home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn -c /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv -o /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/ -i $TMPDIR -t 1```
+```$XCPEDIR -d /home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn -c /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv -o /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/ -i $TMPDIR -t 1```
 
 **Requirements**: 
 1. Design file: ```/home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn```
 2. Cohort file: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv```
-3. Output path: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/```
+3. Output path: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/```
 
 **Cohorts**
 
