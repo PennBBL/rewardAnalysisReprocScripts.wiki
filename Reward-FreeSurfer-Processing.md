@@ -28,8 +28,10 @@ The remainder of subjects were run using FreeSurfer on chead. Both the these scr
 * Full path to log files: ```logs="/data/joy/BBL/projects/rewardAnalysisReproc/qa/freesurfer/logs/"```
 
 ### Output
-Output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
+Output (N = 477): ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 Example directory structure:
-```ls /data/joy/BBL/studies/reward/processedData/structural/freesurfer53/100088/*x7944/
-bem  label  mri  scripts  src  stats  surf  tmp  touch  trash```
+```
+ls /data/joy/BBL/studies/reward/processedData/structural/freesurfer53/100088/*x7944/
+bem  label  mri  scripts  src  stats  surf  tmp  touch  trash
+```
