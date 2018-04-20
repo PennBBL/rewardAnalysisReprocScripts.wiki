@@ -16,7 +16,7 @@ Example command (to run XCP):
 
 **Cohorts**
 
-A cohort file lists all of the subjects of interest that will run through the structural pipeline as a group. This csv consists of three columns which consist of bblids, datexscanids, and path to raw T1 MPRAGE Images. The path to the cohort files is listed below and the command used to create a cohort file is also listed in the following.
+A cohort file lists all of the subjects of interest that will run through the structural pipeline as a group. This csv consists of three columns which consist of bblids, datexscanids, and path to raw T1 MPRAGE Images. The path to the cohort files is the command used to create a cohort file are listed here.
 
 Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```. 
 
