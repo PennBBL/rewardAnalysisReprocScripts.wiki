@@ -8,7 +8,7 @@ For a comprehensive overview of FreeSurfer processing, refer to [this page](http
 
 ### Input
 
-* Subject list: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n198_needFS.csv```
+* Subject list: ```/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/n198_needFS.csv```
 
 Some subjects had already been run using FreeSurfer on monstrum. These subjects were copied over to the reward freesurfer53 directory. The remaining subjects that were run on chead are included in the csv above.
 
