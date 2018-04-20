@@ -1,13 +1,27 @@
 # Reward Processing Wiki
 
 ## General Overview
-This wiki outlines the general structural processing of the 477 reward subjects. All subjects were run using the XCP Engine.
+This wiki outlines the general structural processing of the 477 reward subjects. All modules of the XCP Engine (antsCT, GMD, JLF, roiquant, norm, and strucQA) were run on the reward dataset. Each of these modules is expanded upon below.
 
-## XCP Engine
-All modules of the XCP Engine (antsCT, GMD, JLF, roiquant, norm, and strucQA) were run on the reward dataset. Each of these modules is expanded upon below. Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```. 
+## XCP Engine Code
 
-The XCPEngine was run using the following example command:
-```$XCPEDIR -d /home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn -c /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv -o /data/joy/BBL/studies/reward/processedData/structural/ struct_pipeline/struct_pipeline_201705311006/ -i $TMPDIR -t 1```
+Example command (to run XCP): ```$XCPEDIR -d /home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn -c /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv -o /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/ -i $TMPDIR -t 1```
+* Requirements: 
+1. design file: ```/home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn```
+2. cohort file: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv```
+3. output path: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline/struct_pipeline_201705311006/```
+
+### Cohorts
+
+A Cohort File lists all of the subjects of interest that will run through the structural pipeline as a group. This csv consists of three columns which consist of bblids, datexscanids, and path to raw T1 MPRAGE Images. The path to the cohort files is listed below and the command used to create a cohort file is also listed in the following.
+
+Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```. 
+
+Call:
+```
+subjects=/data/joy/BBL/studies/reward/rawData/*/*/t1/nifti/*.nii.gz
+for s in $subjects; do ID=$(echo $s|cut -d '/' -f8); TP=$(echo $s|cut -d '/' -f9); echo $ID,$TP,$s>> exampleCohort.csv; done
+```
 
 ### AntsCT
 
