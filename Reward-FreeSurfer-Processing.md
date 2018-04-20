@@ -21,8 +21,7 @@ The remainder of subjects were run using FreeSurfer on chead. Both the these scr
 
 Requires:
 
-* FreeSurfer output directory (SUBJECTS_DIR)
-* export SUBJECTS_DIR="/data/joy/BBL/studies/reward/processedData/structural/freesurfer53"
+* FreeSurfer output directory (SUBJECTS_DIR): ```export SUBJECTS_DIR="/data/joy/BBL/studies/reward/processedData/structural/freesurfer53"```
 * List of subjects (slist) (in the form of a wildcard ls statement in the subjects directory): ```slist=$(ls -d /data/joy/BBL/studies/reward/rawData/*/*x*)```
 * MPRAGE nifti (infile): ```infile=ls -d $i/mprage*/*_t1.nii.gz```
 * Full path to log files: ```logs="/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/logs/"```
