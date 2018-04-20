@@ -1,7 +1,7 @@
 # Reward Processing Wiki
 
 ## General Overview
-This wiki outlines the general structural processing of the 477 reward subjects. All subjects were run using both the XCP Engine and FreeSurfer. 
+This wiki outlines the general structural processing of the 477 reward subjects. All subjects were run using the XCP Engine.
 
 ## XCP Engine
 All modules of the XCP Engine (antsCT, GMD, JLF, roiquant, norm, and strucQA) were run on the reward dataset. Each of these modules is expanded upon below. Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```. 
