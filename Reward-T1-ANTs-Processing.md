@@ -44,15 +44,15 @@ Ants path: ```/data/joy/BBL/applications/ants_20151007/bin```
 
 AntsCT output for reward can be found here:
 
-```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/bblid/datexscanid/antsCT```
+```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/$bblid/$datexscanid/antsCT```
 
 **GMD**
 
-GMD output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/bblid/datexscanid/gmd```
+GMD output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/$bblid/$datexscanid/gmd```
 
 **JLF**
 
-JLF output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/bblid/datexscanid/jlf```
+JLF output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/$bblid/$datexscanid/jlf```
 
 * Five subjects failed to run JLF and were re-submitted post-hoc: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort_missing.csv```.
 
@@ -62,14 +62,14 @@ JLF output for reward can be found here: ```/data/joy/BBL/studies/reward/process
 
 Parc file (required input file): ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/example.parc```
 
-Roiquant output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/bblid/datexscanid/roiquant```
+Roiquant output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/$bblid/$datexscanid/roiquant```
 
 **Norm**
 
 Norm template: ```/data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz```
 
-Norm output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/bblid/datexscanid/norm```
+Norm output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/$bblid/$datexscanid/norm```
 
 **strucQA**
 
-strucQA output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/bblid/datexscanid/strucQA```
+strucQA output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/$bblid/$datexscanid/strucQA```
