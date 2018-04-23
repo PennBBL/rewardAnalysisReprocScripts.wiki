@@ -23,7 +23,7 @@ Inputs:
 * Root input path
 * Root output path
 
-Subject level call is here:
+Call is here:
 
 ```
 sublist=/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/n477_scanid_bblid_date_datexscanid.csv
