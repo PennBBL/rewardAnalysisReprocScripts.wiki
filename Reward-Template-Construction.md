@@ -66,7 +66,7 @@ Output: `/data/joy/BBL/studies/reward/templateCohort/template/templatePriors`
 
 Next we segmented the JIF template with ants joint label fusion using the OASIS labels.  
 
-    Script: `/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/jointLabelFusionOasis.sh`
+    Script: /data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/jointLabelFusionOasis.sh
 
 Note that the "target" is the whole-head image from JIF made above.  The labeled images are the whole-head labeled oasis images: `/data/jet/grosspeople/Volumetric/SIEMENS/pipedream2014/antsMalf/data/OASIS30/Heads`
 
@@ -74,11 +74,11 @@ Output of JLF: `/data/joy/BBL/studies/reward/templateNewTest/template/templatePr
 
 Note however, that the JLF wrapper (i.e., antsJointLabelFusion.sh) in the end calls antsJointFusion (JIF) and failed due to a bug. Thus I had to call it manually at the last step.  
 
-    Code: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/jointIntensityFusionOasis.sh`
+    Code: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/jointIntensityFusionOasis.sh
 
 Note that this script, like the JIF call for the template, makes an intermediate "command" file that gets submitted to the grid:
 
-    Code: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/callJifOasis.sh`
+    Code: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/callJifOasis.sh
 
 Thus the segmented image and posteriors get made and are here:
 `/data/joy/BBL/projects/pncReproc2015/template/jlfOasis/jlfLabels.nii.gz`
@@ -90,7 +90,7 @@ Next step is to take the segmeneted image from JLF, and smooth it using a 1mm ke
 
 The CSF that comes out of that segmentation is not great (doesn't include extra-parenchymal CSF) so we get another CSF prior using Atropos on the brain-extracted template image.
 
-    Script that does all this is here: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/makePriors.sh`
+    Script: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/makePriors.sh
 
 As part of this script I also copied over the template images into this "final" directory: `/data/joy/BBL/projects/pncReproc2015/template/pncTemplate_20151029`
 
@@ -103,11 +103,11 @@ Note that originally the UNNORMALIZED priors (prior1.nii.gz, prior2.nii.gz, etc)
 
 As the CSF prior came from k-means, and the others were smoothed JLF segmentations, need to normalize them so the priors add up to 1 at every voxel.
 
-    Script to normalize priors: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormPriorsWrapper.R`
+    Script to normalize priors: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormPriorsWrapper.R
 
 This script is a wrapper that passes parameters to a generalised underlying script (written by the ANTslords) that does the work of renormalising Atropos and JLF priors so that they sum to 1 within the template brain mask:
 
-    Script: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormalizePriorsPreserveCSF.R`
+    Script: /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormalizePriorsPreserveCSF.R
 
 Final normalized priors: `/data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/`
 
