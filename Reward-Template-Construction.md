@@ -3,6 +3,7 @@
 **FINAL OUTPUT IS HERE**
 
 All Template images: `/data/joy/BBL/studies/reward/templateCohort/template`
+
 Select template image: `/data/joy/BBL/studies/reward/n477_dataFreeze/neuroimaging/rewardTemplate`
 
 `Template Brain: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz`
@@ -81,11 +82,11 @@ The output of JLF is here:
 
 Note however, that the JLF wrapper (i..e, antsJointLabelFusion.sh) in the end calls antsJointFusion (JIF) and failed due to a bug.  Thus I had to call it manually at the last step.  
 
-`/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/jointIntensityFusionOasis.sh`
+`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/jointIntensityFusionOasis.sh`
 
 Note that this script, like the JIF call for the template, makes an intermediate "command" file that gets submitted to the grid:
 
-`/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/callJifOasis.sh`
+`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/callJifOasis.sh`
 
 Thus the segmented image and posteriors get made and are here:
 
@@ -100,7 +101,7 @@ Also, the CSF that comes out of that segmentation is not great (doesn't include 
 
 Script that does all this is here:
 
-`/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/makePriors.sh`
+`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/makePriors.sh`
 
 [cut and paste error? can please check that there are no others?]
 
@@ -119,11 +120,11 @@ As the CSF prior came from k-means, and the others were smoothed JLF segmentatio
 
 Script to normalize priors is here:
 
-`/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/renormPriorsWrapper.R`
+`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormPriorsWrapper.R`
 
 This script is a wrapper that passes parameters to a generalised underlying script (written by the ANTslords) that does the work of renormalising Atropos and JLF priors so that they sum to 1 within the template brain mask:
 
-`/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/renormalizePriorsPreserveCSF.R`
+`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormalizePriorsPreserveCSF.R`
 
 Final normalized priors are here:
 
