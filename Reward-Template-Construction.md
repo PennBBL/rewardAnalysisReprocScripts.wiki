@@ -62,7 +62,7 @@ Call: `/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/template
 
 Output: `/data/joy/BBL/studies/reward/templateCohort/template/templatePriors`
 
-*A) Joint Label Fusion*
+_A) Joint Label Fusion_
 
 Next we segmented the JIF template with ants joint label fusion using the OASIS labels.  
 
@@ -84,7 +84,7 @@ Thus the segmented image and posteriors get made and are here:
 `/data/joy/BBL/projects/pncReproc2015/template/jlfOasis/jlfLabels.nii.gz`
 `/data/joy/BBL/projects/pncReproc2015/template/jlfOasis/jlf_Posteriors*`
 
-*B) Make priors*
+_B) Make priors_
 
 Next step is to take the segmeneted image from JLF, and smooth it using a 1mm kernel.
 
@@ -99,7 +99,7 @@ Note that originally the UNNORMALIZED priors (prior1.nii.gz, prior2.nii.gz, etc)
 `/data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm`
 `/data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/kmeans`
 
-*C) Normalize priors*
+_C) Normalize priors_
 
 As the CSF prior came from k-means, and the others were smoothed JLF segmentations, need to normalize them so the priors add up to 1 at every voxel.
 
@@ -113,10 +113,10 @@ Final normalized priors: `/data/joy/BBL/studies/reward/templateCohort/template/t
 
 **Note:** prior_001-prior_006 are different tissue classes: 1 = csf; 2 = Cortical GM; 3 = Cortical WM; 4 = DGM; 5 = brain stem; 6 = cerebellum
 
-*D) Resampling to 2mm space (very fast)*
+_D) Resampling to 2mm space (very fast)_
 
 Output: `/data/joy/BBL/studies/reward/templateCohort/template/templateResample`
 
-*E) Creating maps between template and MNI space*
+_E) Creating maps between template and MNI space_
 
 Output: `/data/joy/BBL/studies/reward/templateCohort/template/templateTransforms`
