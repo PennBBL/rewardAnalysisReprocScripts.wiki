@@ -1,22 +1,24 @@
-### **Construction of a reward sample-specific structural template**
+## Construction of a reward sample-specific structural template
 
-**FINAL OUTPUT IS HERE**
+### Final Output
 
-All Template images: `/data/joy/BBL/studies/reward/templateCohort/template`
+Data freeze path: `/data/joy/BBL/studies/reward/n477_dataFreeze/neuroimaging/rewardTemplate`
 
-Select template image: `/data/joy/BBL/studies/reward/n477_dataFreeze/neuroimaging/rewardTemplate`
+All template images: `/data/joy/BBL/studies/reward/templateCohort/template`
 
-`Template Brain: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz`
+```
+Template Brain: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz
 
-`Template Mask (final): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMask.nii.gz`
+Template Mask (final): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMask.nii.gz
 
-`Template Mask (dilated): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMaskDil.nii.gz`
+Template Mask (dilated): /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateMaskDil.nii.gz
 
-`Normalized priors (tissue classes, but not CSF): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm`
+Normalized priors (tissue classes, but not CSF): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm
 
-`Normalized priors (CSF via Atropos): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/kmeans/kmeansPosterior01.nii.gz`
+Normalized priors (CSF via Atropos): /data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/kmeans/kmeansPosterior01.nii.gz
+```
 
-**1) Select template subject sample:**
+### 1) Select template subject sample:
 
 The objective is to generate a subsample (n = 120) of the reward dataset  is balanced across age, sex, and diagnostic categories. This subsample will subsequently be used to generate a dataset-specific template. Cohort identification requires a table of demographic variables and QA information for the entire dataset.
 
@@ -34,91 +36,63 @@ The objective is to generate a subsample (n = 120) of the reward dataset  is bal
 
 Code: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/BalancedSampleReward032716.R`
 
+Subject lists for 120 subjects are here: `/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120TempSample/`
 
-Subject lists for 120 subjects are here:
-
-`/data/joy/BBL/studies/reward/summaryScores/clinical/subjectData/n120TempSample/`
-
-**2) Creating an initial un-targeted template with antsMultivariateTemplateConstruction.sh**
+### 2) Creating an initial un-targeted template with antsMultivariateTemplateConstruction.sh
 
 Initially ran this without a target, rigid + affine only
 
-Call: 
+Call: `/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 1`
 
-[this code needs to be in repo also]
+Output: `/data/joy/BBL/studies/reward/templateCohort/template/templateInit/`
 
-`/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 1`
+### 3) Creating a targeted template with antsMultivariateTemplateConstruction.sh
 
-Output here:  
+Second iteration using that as a target, default parameters. Note that this initial template was padded before proceeding.
 
-`/data/joy/BBL/studies/reward/templateCohort/template/templateInit/`
+Call: `/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 2`
 
-**3) Creating a targeted template with antsMultivariateTemplateConstruction.sh**
+Output: `/data/joy/BBL/studies/reward/templateCohort/template/templateTarg`
 
-Second iteration using that as a target, default parameters.  [Note that this initial template was padded before proceeding.]
-
-Call: 
-
-`/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 2`
-
-Output here: 
-
-`/data/joy/BBL/studies/reward/templateCohort/template/templateTarg`
-
-**4) JLF using OASIS IMAGES TO MAKE PRIORS**
+### 4) JLF using OASIS images to make priors
 
 Next step is to make priors; this is done in several stages. 
 
-Call: 
+Call: `/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 3`
 
-`/data/joy/BBL/studies/reward/rewardAnalysisReprocScripts/scripts/templateConstructRewardTest -c ~/TEMPLATE/tempCohort_T1_Paths_041317.csv -o /data/joy/BBL/studies/reward/templateCohort/ -r 3`
-
-Output: 
-
-`/data/joy/BBL/studies/reward/templateCohort/template/templatePriors`
+Output: `/data/joy/BBL/studies/reward/templateCohort/template/templatePriors`
 
 *A) Joint Label Fusion*
 
-Next we segmented the JIF template with ants joint label fusion using the OASIS labels.  Script is here:
+Next we segmented the JIF template with ants joint label fusion using the OASIS labels.  
 
-`/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/jointLabelFusionOasis.sh`
+    Script: `/data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/jointLabelFusionOasis.sh`
 
-Note that the "target" is the whole-head image from JIF made above.  The labeled images are the whole-head labeled oasis images
+Note that the "target" is the whole-head image from JIF made above.  The labeled images are the whole-head labeled oasis images: `/data/jet/grosspeople/Volumetric/SIEMENS/pipedream2014/antsMalf/data/OASIS30/Heads`
 
-`/data/jet/grosspeople/Volumetric/SIEMENS/pipedream2014/antsMalf/data/OASIS30/Heads`
+Output of JLF: `/data/joy/BBL/studies/reward/templateNewTest/template/templatePriors/labels`
 
-The output of JLF is here:
+Note however, that the JLF wrapper (i.e., antsJointLabelFusion.sh) in the end calls antsJointFusion (JIF) and failed due to a bug. Thus I had to call it manually at the last step.  
 
-`/data/joy/BBL/studies/reward/templateNewTest/template/templatePriors/labels`
-
-Note however, that the JLF wrapper (i..e, antsJointLabelFusion.sh) in the end calls antsJointFusion (JIF) and failed due to a bug.  Thus I had to call it manually at the last step.  
-
-`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/jointIntensityFusionOasis.sh`
+    Code: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/jointIntensityFusionOasis.sh`
 
 Note that this script, like the JIF call for the template, makes an intermediate "command" file that gets submitted to the grid:
 
-`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/callJifOasis.sh`
+    Code: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/callJifOasis.sh`
 
 Thus the segmented image and posteriors get made and are here:
-
 `/data/joy/BBL/projects/pncReproc2015/template/jlfOasis/jlfLabels.nii.gz`
 `/data/joy/BBL/projects/pncReproc2015/template/jlfOasis/jlf_Posteriors*`
 
 *B) Make priors*
 
-Next step is to take the segmeneted image from JLF, and smooth it using a 1mm kernel
+Next step is to take the segmeneted image from JLF, and smooth it using a 1mm kernel.
 
-Also, the CSF that comes out of that segmentation is not great (doesn't include extra-parenchymal CSF) so we get another CSF prior using Atropos on the brain-extracted template image.
+The CSF that comes out of that segmentation is not great (doesn't include extra-parenchymal CSF) so we get another CSF prior using Atropos on the brain-extracted template image.
 
-Script that does all this is here:
+    Script that does all this is here: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/makePriors.sh`
 
-`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/makePriors.sh`
-
-[cut and paste error? can please check that there are no others?]
-
-As part of this script I also copied over the template images into this "final" directory
-
-`/data/joy/BBL/projects/pncReproc2015/template/pncTemplate_20151029`
+As part of this script I also copied over the template images into this "final" directory: `/data/joy/BBL/projects/pncReproc2015/template/pncTemplate_20151029`
 
 Note that originally the UNNORMALIZED priors (prior1.nii.gz, prior2.nii.gz, etc) lived in this directory, as did the atropos output (in "kmeans") but I later moved them here to reduce confusion.
 
@@ -127,32 +101,22 @@ Note that originally the UNNORMALIZED priors (prior1.nii.gz, prior2.nii.gz, etc)
 
 *C) Normalize priors*
 
-As the CSF prior came from k-means, and the others were smoothed JLF segmentations, need to normalize them so the priors add up to 1 at every voxel
+As the CSF prior came from k-means, and the others were smoothed JLF segmentations, need to normalize them so the priors add up to 1 at every voxel.
 
-Script to normalize priors is here:
-
-`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormPriorsWrapper.R`
+    Script to normalize priors: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormPriorsWrapper.R`
 
 This script is a wrapper that passes parameters to a generalised underlying script (written by the ANTslords) that does the work of renormalising Atropos and JLF priors so that they sum to 1 within the template brain mask:
 
-`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormalizePriorsPreserveCSF.R`
+    Script: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/renormalizePriorsPreserveCSF.R`
 
-Final normalized priors are here:
+Final normalized priors: `/data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/`
 
-`/data/joy/BBL/studies/reward/templateCohort/template/templatePriorsRenorm/`
-
-NOTE: prior_001-prior_006 are different tissue classes: 1 = csf; 2 = Cortical GM; 3 = Cortical WM; 4 = DGM; 5 = brain stem; 6 = cerebellum
+**Note:** prior_001-prior_006 are different tissue classes: 1 = csf; 2 = Cortical GM; 3 = Cortical WM; 4 = DGM; 5 = brain stem; 6 = cerebellum
 
 *D) Resampling to 2mm space (very fast)*
 
-Output:
-
-`/data/joy/BBL/studies/reward/templateCohort/template/templateResample`
+Output: `/data/joy/BBL/studies/reward/templateCohort/template/templateResample`
 
 *E) Creating maps between template and MNI space*
 
-[if possible, would include for mapping this to MNI-- if not no worries]
-
-Output:
-
-`/data/joy/BBL/studies/reward/templateCohort/template/templateTransforms`
+Output: `/data/joy/BBL/studies/reward/templateCohort/template/templateTransforms`
