@@ -3,6 +3,7 @@
 **FINAL OUTPUT IS HERE**
 
 All Template images: `/data/joy/BBL/studies/reward/templateCohort/template`
+Select template image: `/data/joy/BBL/studies/reward/n477_dataFreeze/neuroimaging/rewardTemplate`
 
 `Template Brain: /data/joy/BBL/studies/reward/templateCohort/template/templateMask/templateBrain.nii.gz`
 
@@ -19,7 +20,7 @@ All Template images: `/data/joy/BBL/studies/reward/templateCohort/template`
 [would paste in rationale for this proceudre in addition to linking to code]
 [this code should be in github repo]
 
-`/home/asharma/R/monstrum_R/R/RewardStruc2017/DataQA/BalancedSampleReward032716.R`
+`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/BalancedSampleReward032716.R`
 
 
 Subject lists for 120 subjects are here:
