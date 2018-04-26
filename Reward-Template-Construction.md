@@ -18,10 +18,21 @@ Select template image: `/data/joy/BBL/studies/reward/n477_dataFreeze/neuroimagin
 
 **1) Select template subject sample:**
 
-[would paste in rationale for this proceudre in addition to linking to code]
-[this code should be in github repo]
+The objective is to generate a subsample (n = 120) of the reward dataset  is balanced across age, sex, and diagnostic categories. This subsample will subsequently be used to generate a dataset-specific template. Cohort identification requires a table of demographic variables and QA information for the entire dataset.
 
-`/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/BalancedSampleReward032716.R`
+**Overview of cohort selection strategy**
+
+1. Determine age bins. In this case, age quintiles were used.
+
+2. Define diagnostic categories. We separated subjects into three categories: healthy/controls (no diagnosis), psychotic disorders (schizophrenia, schizoaffective disorder, schizophreniform disorder, psychotic disorder NOS, and clinical risk), and mood disorders (bipolar I, bipolar II, MDD, bipolar NOS, depressive NOS). Subjects whose diagnostic labels did not match any specifications were excluded from further consideration.
+
+3. Screen all subjects using the QA information.
+
+4. Categorize all subjects according to age, sex, and diagnosis. We defined total of 30 categories (5 age * 2 sex * 3 diagnosis).
+
+5. Balance across the 30 categories, ensuring that the same subject is not represented multiple times (e.g., in two different age bins for two different scan sessions).
+
+Code: `/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/template/BalancedSampleReward032716.R`
 
 
 Subject lists for 120 subjects are here:
