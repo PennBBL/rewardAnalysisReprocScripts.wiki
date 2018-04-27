@@ -64,13 +64,13 @@ Output: `/data/joy/BBL/studies/reward/templateCohort/template/templatePriors`
 
 _A) Joint Label Fusion_
 
-Next we segmented the JIF template with ants joint label fusion using the OASIS labels.  
+We segmented the JIF template with ANTs joint label fusion using the OASIS labels.  
 
     Script: /data/joy/BBL/projects/pncReproc2015/pncReproc2015Scripts/template/jointLabelFusionOasis.sh
 
 Note that the "target" is the whole-head image from JIF made above.  The labeled images are the whole-head labeled oasis images: `/data/jet/grosspeople/Volumetric/SIEMENS/pipedream2014/antsMalf/data/OASIS30/Heads`
 
-Output of JLF: `/data/joy/BBL/studies/reward/templateNewTest/template/templatePriors/labels`
+Output: `/data/joy/BBL/studies/reward/templateNewTest/template/templatePriors/labels`
 
 Note however, that the JLF wrapper (i.e., antsJointLabelFusion.sh) in the end calls antsJointFusion (JIF) and failed due to a bug. Thus I had to call it manually at the last step.  
 
