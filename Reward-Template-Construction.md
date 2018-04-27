@@ -20,7 +20,7 @@ Normalized priors (CSF via Atropos): /data/joy/BBL/studies/reward/templateCohort
 
 ### 1) Select template subject sample:
 
-The objective is to generate a subsample (n = 120) of the reward dataset  is balanced across age, sex, and diagnostic categories. This subsample will subsequently be used to generate a dataset-specific template. Cohort identification requires a table of demographic variables and QA information for the entire dataset.
+The objective is to generate a subsample (n = 120) of the reward dataset that is balanced across age, sex, and diagnostic categories. This subsample will subsequently be used to generate a dataset-specific template. Cohort identification requires a table of demographic variables and QA information for the entire dataset.
 
 **Overview of cohort selection strategy**
 
