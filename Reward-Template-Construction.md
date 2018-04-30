@@ -119,4 +119,6 @@ Output: `/data/joy/BBL/studies/reward/templateCohort/template/templateResample`
 
 _E) Creating maps between template and MNI space_
 
+Code: `/data/joy/BBL/studies/reward/templateCohort/template/templateTransforms/antsRegisterMNI.sh`
+
 Output: `/data/joy/BBL/studies/reward/templateCohort/template/templateTransforms`
