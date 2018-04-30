@@ -1,6 +1,5 @@
 # Reward Processing Wiki
 
-[lauren note -- need to remove home dirs]
 
 ## General Overview
 This wiki outlines the general structural processing of the 477 reward subjects. All modules of the XCP Engine (antsCT, GMD, JLF, roiquant, norm, and strucQA) were run on the reward dataset. Each of these modules is expanded upon below.
@@ -9,10 +8,10 @@ This wiki outlines the general structural processing of the 477 reward subjects.
 
 Example command (to run XCP): 
 
-```$XCPEDIR -d /home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn -c /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv -o /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/ -i $TMPDIR -t 1```
+```$XCPEDIR -d /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/struct_pipeline_Cohort1_201705311006.dsn -c /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv -o /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/ -i $TMPDIR -t 1```
 
 **Requirements**: 
-1. Design file: ```/home/asharma/xcpEngine/designs/struct_pipeline_Cohort1_201705311006.dsn```
+1. Design file: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/struct_pipeline_Cohort1_201705311006.dsn```
 2. Cohort file: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv```
 3. Output path: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/```
 
