@@ -2,7 +2,7 @@
 
 ### Final Output
 
-Data freeze path: `/data/joy/BBL/studies/reward/n477_dataFreeze/neuroimaging/rewardTemplate`
+Data freeze path (original images and 2mm versions of all template images): `/data/joy/BBL/studies/reward/n477_dataFreeze/neuroimaging/rewardTemplate`
 
 All template images: `/data/joy/BBL/studies/reward/templateCohort/template`
 
