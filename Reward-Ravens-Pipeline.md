@@ -47,7 +47,7 @@ For the following call each variable is defined as:
 
 ## Output
 
-Output path: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
+Output path: ```/data/jux/BBL/studies/reward/processedData/structural/ravens```
 
 The pipeline outputs generates the following:
 
@@ -74,11 +74,11 @@ The output of the pipeline has the suffix ```${bblid}_${scanid}_RAVENS_2GM_2mm.n
 
 We also calculated the spatial correlation between the template in subject space and the extracted brain image for QA purposes. 
 * script: [spatial corr code](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/output_Ravens_MeanGM_CT.sh)
-* output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/ravens/n477_Ravens_MeanCT.csv```
+* output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/n489_Ravens_MeanCT.csv```
 
 **Code**:
 This [script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/generateQA_Ravens_meanCT.R) was then used to assess outliers. Outliers were determined as being +/- 2.5 SD from the mean. This resulted in the exclusion of 9 subjects (listed in the output file below).
 
-**Output**: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/ravens/n477_ravensQA.csv```
+**Output**: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/n489_ravensQA.csv```
 
 Final sample: N = 468
