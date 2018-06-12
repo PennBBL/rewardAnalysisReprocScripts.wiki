@@ -81,4 +81,4 @@ This [script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master
 
 **Output**: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/n489_ravensQA.csv```
 
-Final sample: N = 468
+Final sample: N = 480
