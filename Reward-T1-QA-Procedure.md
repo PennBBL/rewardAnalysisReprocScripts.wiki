@@ -1,7 +1,7 @@
 # T1 QA Process
 
 Final QA csv: 
-```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv```
+```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
 
 Brief: Regional data derived from various pipelines went through various QA steps. These involved:
 
@@ -21,7 +21,7 @@ Process: Euler threshold of -197: those with Euler numbers lower than -197 were 
 
 FreeSurfer directory home: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
-Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/cnrEulerCalc.sh```
+Script: ```/data/jjux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/cnrEulerCalc.sh```
 
 Output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/euler_reward.csv```
 
@@ -30,7 +30,7 @@ Output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/euler_reward
 
 Brief: Creates a union of JLF and CT GM Mask.
 
-Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/createUnionJLFAndCTGMMask.sh```
+Script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/createUnionJLFAndCTGMMask.sh```
 
 Example output: ```/data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/100088/*x7944/jlf/100088_*x7944_jlfLabelsANTsCTIntersection.nii.gz```
 
@@ -40,7 +40,7 @@ Generate volume and cortical thickness values
 
 **JLF Volumes**
 
-Scripts: All of these scripts live in ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1```. The final output for the JLF volume values were produced by the following scripts:
+Scripts: All of these scripts live in ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1```. The final output for the JLF volume values were produced by the following scripts:
 
 1. ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/prepareDataValues.sh```
     * This is the top level script which should be called to produce all of the output.
@@ -55,15 +55,15 @@ Scripts: All of these scripts live in ```/data/joy/BBL/projects/rewardAnalysisRe
 
 Output:
 
-```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsCTIntersectionCt_20170731.csv```
+```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20170731.csv```
 
 **ANTsCT Values**
 
 Brief: CT values were produced for the JLF atlas and merged into a final csv using prepAntsCTJLFOutput.R.
 
-Output: The n477 CT values can be found here on chead:
+Output: The n489 CT values can be found here on chead:
 
-```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsCTIntersectionCt_20170731.csv```
+```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20170731.csv```
 
 **Correlation Values**
 
@@ -74,25 +74,25 @@ Script: ```/data/joy/BBL/applications/xcpEngine/utils/qualityWrapper```
 * example call: $XCPEDIR/qualityWrapper -d </path/to/your/design/file.dsn> -S 3
 * this scripts creates the output in the same place that your design file products its output
 
-Output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_norm.csv```
+Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm.csv```
 
 ## Distribution-based flagging of quantified measures from pipeline output
 
-Script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/overallQAJLF.R```
+Script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/overallQAJLF.R```
 
 Input measures: JLFVol, JLF_CT, CTVol, normCrossCorr
-* JLFVol: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsCTIntersectionVol_20170721.csv```
-* JLF_CT: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_jlfAntsValuesCT_20170721.csv```
-* CTVol: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_ctVol20170721.csv```
-* normCrossCorr: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_norm_20170721.csv```
+* JLFVol: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionVol_20170721.csv```
+* JLF_CT: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsValuesCT_20170721.csv```
+* CTVol: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_ctVol20170721.csv```
+* normCrossCorr: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm_20170721.csv```
 
-Output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv```
+Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
 
 ## Manual review of images flagged by any outlier (including JLF or Euler)
 
 Brief: Visual inspection of subjects flagged in the distribution-based quantified measures. 
 
-1. For this procedure, refer to ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n477_reward_QAFlags_Structural_final.csv``` (column: ManualFlag).
+1. For this procedure, refer to ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv``` (column: ManualFlag).
 
 2. Look at the flagged image for each subject with a non-zero number in the "sumOfFlags" column. 
 
