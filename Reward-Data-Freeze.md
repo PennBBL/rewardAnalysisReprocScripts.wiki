@@ -14,16 +14,16 @@
 
 ## FreeSurfer
 * [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-FreeSurfer-Processing)
-* Input: 477
-* Output: 477
-* Post-QA N: NA
+* Input: 489
+* Output: 489
+* Post-QA N: 486
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 ## Ravens
 * [Ravens wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Ravens-Pipeline)
-* Input: 477
-* Output: 477
-* Post-QA N: 468
+* Input: 489
+* Output: 489
+* Post-QA N: 480
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
 ## Restbold ***
@@ -35,7 +35,7 @@
 
 ## T1
 * [T1 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-ANTs-Processing)
-* Input: 477
-* Output: 477
-* Post-QA N: 471
+* Input: 489
+* Output: 489
+* Post-QA N: NA
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/```
