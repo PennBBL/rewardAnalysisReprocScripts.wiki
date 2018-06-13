@@ -1,7 +1,7 @@
 # T1 QA Process
 
 Final QA csv: 
-```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
+```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
 
 Brief: Regional data derived from various pipelines went through various QA steps. These involved:
 
@@ -21,9 +21,9 @@ Process: Euler threshold of -197: those with Euler numbers lower than -197 were 
 
 FreeSurfer directory home: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
-Script: ```/data/jjux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/cnrEulerCalc.sh```
+Script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/cnrEulerCalc.sh```
 
-Output: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/t1/output/euler_reward.csv```
+Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/euler_reward.csv```
 
 
 ## AntsCT-JLF Intersection Image ##
@@ -42,7 +42,7 @@ Generate volume and cortical thickness values
 
 Scripts: All of these scripts live in ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1```. The final output for the JLF volume values were produced by the following scripts:
 
-1. ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/prepareDataValues.sh```
+1. ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/prepareDataValues.sh```
     * This is the top level script which should be called to produce all of the output.
 
 2. prepSubjFields.R: This script is called from within prepareDataValues.sh and creates the proper bblid and scanid fields.
