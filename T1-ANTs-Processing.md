@@ -61,7 +61,7 @@ JLF output for reward can be found here: ```/data/joy/BBL/studies/reward/process
 
 **Roiquant**
 
-Parc file (required input file): ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/example.parc```
+Parc file (required input file): ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/example.parc```
 
 Roiquant output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/$bblid/$datexscanid/roiquant```
 
