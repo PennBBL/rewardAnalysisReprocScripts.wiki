@@ -15,6 +15,6 @@ Code: `/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/f
 
 Create external reconstructions: `/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer/fsqc.sh`
 * This script will create .tif files for all subjects in the SUBJECTS_DIR directory. It will then concatenate those .tif files into a single index.html
-* Any subject with a bad external reconstruction and euler number of less than -200 was marked with a "1" under exclude/
+* Any subject with a bad external reconstruction and euler number of less than -200 was marked with a "1" under exclude
 
 Euler number method reference: [https://www.biorxiv.org/content/early/2017/10/01/125161](https://www.biorxiv.org/content/early/2017/10/01/125161)
