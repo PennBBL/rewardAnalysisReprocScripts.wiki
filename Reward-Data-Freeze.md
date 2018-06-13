@@ -1,6 +1,6 @@
 ## B0/T2*
 * [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
-* Input: 274 (! missing dicoms, currently looking)
+* Input: 274 (! previously missing dicoms, currently processing)
 * Output: 274 
 * Post-QA N: NA
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star/```
