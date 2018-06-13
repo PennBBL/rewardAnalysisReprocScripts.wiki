@@ -2,7 +2,7 @@
 
 ### General Overview 
 
-This wiki outlines the FreeSurfer processing of the 477 reward subjects. All subjects were processed using FreeSurfer v5.3.
+This wiki outlines the FreeSurfer processing of 489 reward subjects. All subjects were processed using FreeSurfer v5.3.
 
 For a comprehensive overview of FreeSurfer processing, refer to [this page](https://github.com/PennBBL/pncReproc2015Scripts/wiki/FreeSurfer-v5.3-CFN-Processing-Pipeline-Overview).
 
@@ -15,7 +15,7 @@ Some subjects had already been run using FreeSurfer on monstrum. These subjects 
 
 ### Processing 
 
-The remainder of subjects were run using FreeSurfer on chead. Both the these scripts live in ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer```.
+The remainder of subjects were run using FreeSurfer on chead. Both the these scripts live in ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer```.
 
 * surf2grid.sh: wrapper script that specifies the subjects to be run using FreeSurfer 
 * freesurfer_grid_submission.sh: script submitted by the wrapper script that runs FreeSurfer on the subjects given by the wrapper script 
@@ -23,9 +23,9 @@ The remainder of subjects were run using FreeSurfer on chead. Both the these scr
 **Requires**:
 
 * FreeSurfer output directory: ```SUBJECTS_DIR="/data/joy/BBL/studies/reward/processedData/structural/freesurfer53"```
-* List of subjects: ```slist=$(cat /data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/n198_needFS.csv)```
+* List of subjects: ```slist=$(cat /data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/n198_needFS.csv)```
 * MPRAGE nifti (infile): ``` infile=`ls -d /data/joy/BBL/studies/reward/rawData/$subjid/t1/nifti/*t1.nii.gz` ```
-* Full path to log files: ```logs="/data/joy/BBL/projects/rewardAnalysisReproc/qa/freesurfer/logs/"```
+* Full path to log files: ```logs="/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/logs/"```
 
 **Steps**:
 
@@ -40,13 +40,13 @@ The remainder of subjects were run using FreeSurfer on chead. Both the these scr
 5. If the surfpath is empty, then the raw MPRAGE nifti (infile), subject specific (not timepoint specific) output directory (SUBJECTS_DIR), and subject/timepoint specific subject id (subjid) are passed to the next script (freesurfer_grid_submission.sh) to run on the grid.
 
 ```
-qsub -V -e $logs -o $logs -q all.q -S /bin/bash /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer/freesurfer_grid_submission.sh $infile $SUBJECTS_DIR $subjid
+qsub -V -e $logs -o $logs -q all.q -S /bin/bash /data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer/freesurfer_grid_submission.sh $infile $SUBJECTS_DIR $subjid
 ```
 
 6. The script then moves on to the next subject in the loop and performs the same steps
 
 ### Output
-Output (N = 477): ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
+Output (N = 489): ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 Example directory structure:
 ```
