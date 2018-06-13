@@ -33,7 +33,7 @@ A design file is used to define the input and output path, as well as to set whi
 
 Design File:
 
-```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/struct_pipeline_201705311006.dsn```
+```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/design/struct_pipeline_201705311006.dsn```
 
 ## Output
 
