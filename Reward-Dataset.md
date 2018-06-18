@@ -1,22 +1,15 @@
 ## B0/T2*
 * [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
-* Input: 274 (! previously missing dicoms, currently processing)
-* Output: 274 
+* Input: 489 [44 removed due to no B0 dicoms]
+* Output: 445
 * Post-QA N: NA
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star/```
 
-## Dico
-* [Dico wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
-* Input: 274
-* Output: 263
-* Post-QA N: 263
-* Processed output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico```
-
 ## FreeSurfer
 * [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-FreeSurfer-Processing)
-* Input: 489
-* Output: 489
-* Post-QA N: 486
+* Input: 491
+* Output: 491
+* Post-QA N: 488
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 ## Ravens
