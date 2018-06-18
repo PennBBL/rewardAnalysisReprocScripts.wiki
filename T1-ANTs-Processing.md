@@ -8,7 +8,7 @@ This wiki outlines the general structural processing of 489 reward subjects. All
 
 Example command (to run XCP): 
 
-```$XCPEDIR -d /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/struct_pipeline_Cohort1_201705311006.dsn -c /data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort1.csv -o /data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/ -i $TMPDIR -t 1```
+```$XCPEDIR -d /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/struct_pipeline_Cohort1_201705311006.dsn -m c```
 
 **Requirements**: 
 1. Design file: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/struct_pipeline_Cohort1_201705311006.dsn```
