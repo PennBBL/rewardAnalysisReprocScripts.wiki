@@ -13,7 +13,7 @@
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 ## Ravens
-* [Ravens wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Ravens-Pipeline)
+* [Ravens wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Ravens-Processing-&-QA)
 * Input: 489
 * Output: 489
 * Post-QA N: 480
