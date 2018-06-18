@@ -1,6 +1,6 @@
 ## B0/T2*
 * [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
-* Input: 489 [44 removed due to no B0 dicoms]
+* Input: 489 
 * Output: 445
 * Post-QA N: NA
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star/```
