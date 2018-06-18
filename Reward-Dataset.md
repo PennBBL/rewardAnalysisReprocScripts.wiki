@@ -6,7 +6,7 @@
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star/```
 
 ## FreeSurfer
-* [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-FreeSurfer-Processing)
+* [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/FreeSurfer-Processing)
 * Input: 491
 * Output: 491
 * Post-QA N: 488
