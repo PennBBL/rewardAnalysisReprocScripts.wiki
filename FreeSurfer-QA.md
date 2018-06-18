@@ -6,7 +6,7 @@ Final QA csv:
 ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/eulerQA_20180611.csv```
 
 QA breakdown:
-* 489 subjects total; 3 marked for exclusion.
+* 491 subjects total; 3 marked for exclusion.
 * all subjects marked with a "1" in the exclude column should be excluded from analysis
 
 Calculate euler number:
