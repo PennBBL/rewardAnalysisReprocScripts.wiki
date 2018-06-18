@@ -10,6 +10,7 @@ QA breakdown:
 * all subjects marked with a "1" in the exclude column should be excluded from analysis
 
 Calculate euler number:
+
 Code: `/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer/cnrEulerCalc.sh`
 * this script will calculate the euler number for both the left and right hemisphere
 
