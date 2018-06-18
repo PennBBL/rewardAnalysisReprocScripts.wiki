@@ -54,24 +54,3 @@ You can refer to examples of these images [here](https://github.com/PennBBL/pncR
 Each B0 map was visually inspected via the slicesdir command. Two images (16467/*x5943 and 17794/*x7922) warranted exclusion as evidenced in ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```.
 
 Exclusion csv: ```/data/joy/BBL/projects/rewardAnalysisReproc/qa/b0/n477_reward_QA_b0.csv```
-
-
-## Apply B0 maps to restbold images
-
-B0 maps were applied using the following method:
-
-Scripts: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/applyDicoCorrectWrapper.sh```
-* Command to run: ```./applyDicoCorrectWrapper.sh -r /data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/rpsPaths.txt```
-
-Required input:
-* Subject list (to RPS images): ```/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/rpsPaths.txt``` 
-* Example dicoms: ```/data/joy/BBL/studies/reward/rawData/99949/*/restbold/dicom/99949_*x9044_restbold_exampleDicom.dcm``` (one for each subject)
-
-Output: ```/data/joy/BBL/studies/reward/processedData/restbold/dico/```
-```   
-   *_dico.nii.gz  
-   *_shiftmap.nii.gz 
-   *_shims.txt
-```
-
-Note that subject 16973/*x6418 did not have a restbold nifti and thus does not have output for this set.
