@@ -2,7 +2,7 @@
 
 ### General Overview 
 
-This wiki outlines the FreeSurfer processing of 489 reward subjects. All subjects were processed using FreeSurfer v5.3.
+This wiki outlines the FreeSurfer processing of 491 reward subjects. All subjects were processed using FreeSurfer v5.3.
 
 For a comprehensive overview of FreeSurfer processing, refer to [this page](https://github.com/PennBBL/pncReproc2015Scripts/wiki/FreeSurfer-v5.3-CFN-Processing-Pipeline-Overview).
 
@@ -46,7 +46,7 @@ qsub -V -e $logs -o $logs -q all.q -S /bin/bash /data/jux/BBL/projects/rewardAna
 6. The script then moves on to the next subject in the loop and performs the same steps
 
 ### Output
-Output (N = 489): ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
+Output (N = 491): ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 Example directory structure:
 ```
