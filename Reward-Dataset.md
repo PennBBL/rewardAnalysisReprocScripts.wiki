@@ -19,7 +19,7 @@
 * Post-QA N: 480
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
-## T1
+## XCP T1
 * [T1 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-T1-ANTs-Processing)
 * Input: 489
 * Output: 489
