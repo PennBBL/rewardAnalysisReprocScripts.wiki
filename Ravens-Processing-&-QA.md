@@ -23,14 +23,14 @@ Inputs:
 * Root input path
 * Root output path
 
-Call is here:
+Example call is here:
 
 ```
-sublist=/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/n477_scanid_bblid_date_datexscanid.csv
-logpath=/data/joy/BBL/projects/rewardAnalysisReproc/qa/ravens/logs
+sublist=/data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/n489_bblid_datexscanid_scanid.csv
+logpath=/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/logs
 inpath=/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/
 outpath=/data/joy/BBL/studies/reward/processedData/structural/ravens/
-/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/ravens/dramms_chead_que.sh $sublist $logpath $inpath $outpath
+/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/ravens/dramms_chead_que.sh $sublist $logpath $inpath $outpath
 ```
 
 Each individual DRAMMS calls looks like this:
