@@ -74,7 +74,7 @@ Script: ```/data/joy/BBL/applications/xcpEngine/utils/qualityWrapper```
 * example call: $XCPEDIR/qualityWrapper -d </path/to/your/design/file.dsn> -S 3
 * this scripts creates the output in the same place that your design file produces its output
 
-Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm.csv```
+Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm_20180611.csv```
 
 ## Distribution-based flagging of quantified measures from pipeline output
 
