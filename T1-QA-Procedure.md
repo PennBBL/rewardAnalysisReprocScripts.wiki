@@ -87,7 +87,7 @@ Input measures: JLFVol, JLF_CT, CTVol, normCrossCorr
 * normCrossCorr: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm_20170721.csv```
 
 Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
-* this was merged with ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/eulerQA_20180611.csv``` to include each subjects' euler number.
+* this was merged with ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/eulerQA_20180611.csv``` to include the euler flag for each subject.
 
 ## Manual review of images flagged by any outlier (including JLF or Euler)
 
