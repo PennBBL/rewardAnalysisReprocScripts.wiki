@@ -72,7 +72,7 @@ Brief: Correlation values were concatenated from $bblid_$datexscanid_quality.csv
 Script: ```/data/joy/BBL/applications/xcpEngine/utils/qualityWrapper```
 * this script is called from the command line
 * example call: $XCPEDIR/qualityWrapper -d </path/to/your/design/file.dsn> -S 3
-* this scripts creates the output in the same place that your design file products its output
+* this scripts creates the output in the same place that your design file produces its output
 
 Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm.csv```
 
