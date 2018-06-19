@@ -54,3 +54,7 @@ You can refer to examples of these images [here](https://github.com/PennBBL/pncR
 Each B0 map was visually inspected via the slicesdir command. Two images (16467/*x5943 and 17794/*x7922) warranted exclusion as evidenced in ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```.
 
 Exclusion csv: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/n445_rewardB0_exclude.csv```
+
+Final N = 441. 
+
+445 run through b0. 4 removed for qa.Of the 489 with structural data, the 44 that do not have b0 output are documented here: `/data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/n44_rewardb0_exclusion_comments.csv`
