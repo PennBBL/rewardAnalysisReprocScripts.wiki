@@ -2,7 +2,7 @@
 
 
 ## General Overview
-This wiki outlines the general structural processing of 489 reward subjects. All modules of the XCP Engine (antsCT, GMD, JLF, roiquant, norm, and strucQA) were run on the reward dataset. Each of these modules is expanded upon below.
+This wiki outlines the general structural processing of 489 reward subjects. All modules of the XCP Engine (antsCT, GMD, JLF, roiquant, norm, and strucQA) were run on the reward dataset. Each of these modules is expanded upon below. (XCP version 5)
 
 ## Run the XCP Engine
 
