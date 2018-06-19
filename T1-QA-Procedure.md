@@ -91,7 +91,7 @@ Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_
 
 ## Manual review of images flagged by any outlier (including JLF or Euler)
 
-Brief: Visual inspection of subjects flagged in the distribution-based quantified measures. 
+Brief: Visual inspection of subjects flagged in the distribution-based quantified measures. This resulted in the final exclusion of 6 subjects. 
 
 1. For this procedure, refer to ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
 
@@ -101,4 +101,4 @@ Brief: Visual inspection of subjects flagged in the distribution-based quantifie
 
     Non-excluded example: As subject 12073/*x2958 was flagged for JJLFVolROIFlag, it had a sum of 1 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to not exclude, resulting in a "0"  "finalFlag column."
 
-Final N = 449, with a total of 40 subjects were flagged for exclusion.
+Final N = 449, with a total of 6 subjects were flagged for final exclusion.
