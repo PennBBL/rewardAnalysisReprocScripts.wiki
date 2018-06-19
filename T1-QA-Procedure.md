@@ -87,15 +87,18 @@ Input measures: JLFVol, JLF_CT, CTVol, normCrossCorr
 * normCrossCorr: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm_20170721.csv```
 
 Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
+* this was merged with ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/eulerQA_20180611.csv``` to include each subjects' euler number.
 
 ## Manual review of images flagged by any outlier (including JLF or Euler)
 
 Brief: Visual inspection of subjects flagged in the distribution-based quantified measures. 
 
-1. For this procedure, refer to ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv``` (column: ManualFlag).
+1. For this procedure, refer to ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
 
-2. Look at the flagged image for each subject with a non-zero number in the "sumOfFlags" column. 
+2. Look at the flagged image for each subject with a "1" in any of the flag columns. 
 
-    Excluded example: As subject 13128/*x2957 was flagged for JLFVolROIFlag, JLFVolLateralFlag, JLFCTROIFlag, JLFCTLateralFlag , and brainMaskFlag, it had a sum of 5 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to exclude, resulting in a "1" "ManualFlag" column and thus in the "t1Exclude column."
+    Excluded example: As subject 13128/*x2957 was flagged for JLFVolROIFlag, JLFVolLateralFlag, JLFCTROIFlag, JLFCTLateralFlag , and brainMaskFlag. Manually reviewing this subject resulted in the decision to exclude, resulting in a "1" in the "finalFlag" column.
 
-    Non-excluded example: As subject 12073/*x2958 was flagged for JJLFVolROIFlag, it had a sum of 1 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to not exclude, resulting in a "0" in the "ManualExclude" column and thus in the "t1Exclude column."
+    Non-excluded example: As subject 12073/*x2958 was flagged for JJLFVolROIFlag, it had a sum of 1 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to not exclude, resulting in a "0"  "finalFlag column."
+
+A total of 40 subjects were flagged for exclusion
