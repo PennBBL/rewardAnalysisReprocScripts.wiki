@@ -57,4 +57,4 @@ Exclusion csv: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/n445_rewardB
 
 Final N = 441. 
 
-445 run through b0. 4 removed for qa.Of the 489 with structural data, the 44 that do not have b0 output are documented here: `/data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/n44_rewardb0_exclusion_comments.csv`
+445 subjects were run through b0. 4 removed for qa.Of the 489 with structural data, the 44 that do not have b0 output are documented here: `/data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/n44_rewardb0_exclusion_comments.csv`
