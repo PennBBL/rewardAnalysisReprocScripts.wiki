@@ -23,5 +23,5 @@
 * [T1 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-ANTs-Processing)
 * Input: 489
 * Output: 489
-* Post-QA N: 449
+* Post-QA N: 483
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/```
