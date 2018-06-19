@@ -55,7 +55,7 @@ Scripts: All of these scripts live in ```/data/jux/BBL/projects/rewardAnalysisRe
 
 Output:
 
-```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20170731.csv```
+```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20180611.csv```
 
 **ANTsCT Values**
 
@@ -63,7 +63,7 @@ Brief: CT values were produced for the JLF atlas and merged into a final csv usi
 
 Output: The n489 CT values can be found here on chead:
 
-```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20170731.csv```
+```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20180611.csv```
 
 **Correlation Values**
 
@@ -81,10 +81,10 @@ Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm_20
 Script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/overallQAJLF.R```
 
 Input measures: JLFVol, JLF_CT, CTVol, normCrossCorr
-* JLFVol: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionVol_20170721.csv```
-* JLF_CT: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsValuesCT_20170721.csv```
-* CTVol: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_ctVol20170721.csv```
-* normCrossCorr: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm_20170721.csv```
+* JLFVol: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionVol_20180611.csv```
+* JLF_CT: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsValuesCT_20180611.csv```
+* CTVol: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_ctVol20180611.csv```
+* normCrossCorr: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm_20180611.csv```
 
 Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
 * this was merged with ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/eulerQA_20180611.csv``` to include the euler flag for each subject.
