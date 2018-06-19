@@ -23,7 +23,7 @@ FreeSurfer directory home: ```/data/joy/BBL/studies/reward/processedData/structu
 
 Script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/cnrEulerCalc.sh```
 
-Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/euler_reward.csv```
+Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/euler_reward.csv```
 
 
 ## AntsCT-JLF Intersection Image ##
