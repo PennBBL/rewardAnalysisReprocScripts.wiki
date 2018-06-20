@@ -55,7 +55,7 @@ Scripts: All of these scripts live in ```/data/jux/BBL/projects/rewardAnalysisRe
 
 Output:
 
-```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20180611.csv```
+```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20180612.csv```
 
 **ANTsCT Values**
 
@@ -63,7 +63,7 @@ Brief: CT values were produced for the JLF atlas and merged into a final csv usi
 
 Output: The n489 CT values can be found here on chead:
 
-```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20180611.csv```
+```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_jlfAntsCTIntersectionCt_20180612.csv```
 
 **Correlation Values**
 
