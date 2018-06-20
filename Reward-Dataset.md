@@ -1,26 +1,28 @@
 ## B0/T2*
-* [B0 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
+* [B0 processing & QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
 * Input: 445
 * Output: 445
 * Post-QA N: 441
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star/```
 
 ## FreeSurfer
-* [FreeSurfer wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/FreeSurfer-Processing)
+* [FreeSurfer processing guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/FreeSurfer-Processing)
+* [FreeSurfer QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/FreeSurfer-QA)
 * Input: 491
 * Output: 491
 * Post-QA N: 488
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
 ## Ravens
-* [Ravens wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Ravens-Processing-&-QA)
+* [Ravens processing & QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Ravens-Processing-&-QA)
 * Input: 489
 * Output: 489
 * Post-QA N: 480
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
 ## XCP T1
-* [T1 wiki guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-ANTs-Processing)
+* [T1 processing guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-ANTs-Processing)
+* [T1 QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-ANTs-QA-Procedure)
 * Input: 489
 * Output: 489
 * Post-QA N: 483
