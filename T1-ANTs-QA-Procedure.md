@@ -32,7 +32,7 @@ Brief: Creates a union of JLF and CT GM Mask.
 
 Script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/createUnionJLFAndCTGMMask.sh```
 
-Example output: ```/data/joy/BBL/studies/reward/processedData/struct_pipeline/struct_pipeline_201705311006/100088/*x7944/jlf/100088_*x7944_jlfLabelsANTsCTIntersection.nii.gz```
+Example output: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/100088/*x7944/jlf/100088_*x7944_jlfLabelsANTsCTIntersection.nii.gz```
 
 ## Quantification of regional values and correlation values
 
