@@ -79,8 +79,8 @@ Two automated measures were used to flag images for manual review: the mean GM r
 * output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/n491_Ravens_Mean.csv```
 
 **Code**:
-This [script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/generateQA_Ravens_meanCT.R) was then used to assess outliers. Outliers were determined as being +/- 2.5 SD from the mean for either ravens GM or spatial correlation. These participants were flagged for review and then excluded based on manual review.  This process resulted in the exclusion of 9 subjects (listed in the output file below).
+This [script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/ravensQA.sh) was then used to assess outliers. Outliers were determined as being +/- 2.5 SD from the mean for either ravens GM or spatial correlation. These participants were flagged for review and then excluded based on manual review.  This process resulted in the exclusion of 9 subjects (listed in the output file below).
 
-**Output**: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/n489_ravensQA.csv```
+**Output**: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/n491_ravensQA.csv```
 
-Final sample: N = 480
+Final sample: N = 481
