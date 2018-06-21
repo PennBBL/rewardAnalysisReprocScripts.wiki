@@ -20,7 +20,7 @@ All outputs were created using these two scripts (runB0Calc.sh & dico_b0calc_v4_
     3. Check for the magnitude and phase dicoms located in ```/data/joy/BBL/studies/reward/rawData/*/*/b0_*```
 
 
-2. Calculate B0: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/dico_b0calc_v4_afgr.sh```
+2. Calculate B0: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/dico/dico_b0calc_v4_afgr.sh```
 * This script is called by runB0Calc.sh to creates the output rps maps for each subject (rps map is a distortion map in radians per seconds). 
 * Requires five inputs: output directory, dicom directory for either magnitude or phase, dicom directory for either magnitude or phase, raw T1 image in RPI orientation, extracted T1 image
 ```
