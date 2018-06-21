@@ -1,4 +1,4 @@
-# Reward Dataset Overview
+## Reward Dataset Overview
 
 ## B0/T2*
 * [B0/T2* processing & QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-B0-&-T2*-Processing-and-QA)
