@@ -2,7 +2,7 @@
 
 ## Overview
 
-General Overview: Distortion correction is applied to images in order to address distortion in areas of the brain near cavities such as the frontal orbital areas. The proximity to the air introduces distortions to the raw images. Applying distortion correction seeks to remove these artefacts. In order to apply the distortion correction a B0 map must first be created, and then the B0 map will be applied to the modality of choice.
+General Overview: Distortion correction is applied to images in order to address distortion in areas of the brain near cavities such as the frontal orbital areas. The proximity to the air introduces distortions to the raw images. Applying distortion correction seeks to remove these artefacts. In order to apply the distortion correction a B0 map must first be created, and then the B0 map will be applied to the modality of choice.  This wiki and code ONLY covers the creation of the B0 map, NOT the application of it to the BOLD timeseries.  Also, a T2* map is made in this process, which reflects susceptibility artifact due to minerals like iron.
 
 Output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star```
 
