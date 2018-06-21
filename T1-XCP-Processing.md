@@ -19,9 +19,7 @@ Example command (to run XCP):
 
 A cohort file lists all of the subjects of interest that will run through the structural pipeline as a group. This csv consists of three columns: bblids, datexscanids, and path to raw T1 MPRAGE Images. The path to the cohort files is the command used to create a cohort file are listed here. 
 
-Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```.
-
-{@lbeard can you move this to the projects folders and update this path?} 
+Subjects were run in four cohorts: ```/data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/t1/cohort*.csv```.
 
 Create cohort file: 
 ```
@@ -57,9 +55,7 @@ GMD output for reward can be found here: ```/data/joy/BBL/studies/reward/process
 
 JLF output for reward can be found here: ```/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/$bblid/$datexscanid/jlf```
 
-* Five subjects failed to run JLF and were re-submitted post-hoc: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort_missing.csv```.
-
-{@lbeard-- also move this to project folder}
+* Five subjects failed to run JLF and were re-submitted post-hoc: ```/data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/t1/cohort_missing.csv```.
 
 * For the five that failed, the xcpEngine also had to be re-run to generate the "JLF_val_corticalThickness.1D" file: ```xcpEngine -d /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/struct_pipeline_Cohort_Missing_201705311006.dsn -m c -t```
 
