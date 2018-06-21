@@ -26,9 +26,9 @@ All outputs were created using these two scripts (runB0Calc.sh & dico_b0calc_v4_
 ```
 dico_b0calc_v4_afgr.sh  		
 /data/joy/BBL/studies/reward/processedData/b0mapwT2star	
-/data/joy/BBL/studies/reward/rawData/*/*/b0_* 		 		
-/data/joy/BBL/studies/reward/rawData/*/*/t1/nifti/*_t1.nii.gz		
-/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/*/*/antsCT/*_ExtractedBrain0N4.nii.gz
+/data/joy/BBL/studies/reward/rawData/bblid/datexscanid/b0_* 		 		
+/data/joy/BBL/studies/reward/rawData/bblid/datexscanid/t1/nifti/*_t1.nii.gz		
+/data/joy/BBL/studies/reward/processedData/structural/struct_pipeline_201705311006/bblid/datexscanid/antsCT/*_ExtractedBrain0N4.nii.gz
 ```
 
 ### Outputs
