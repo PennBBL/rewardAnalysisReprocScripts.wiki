@@ -69,7 +69,7 @@ Output: The n489 CT values can be found here on chead:
 
 Brief: Spatial correlation measures the alignment between the normalized brain and the template brain.  Spatial correlation values were concatenated from $bblid_$datexscanid_quality.csv files that are produced from the pipeline. 
 
-Script: ```/data/joy/BBL/applications/xcpEngine/utils/qualityWrapper```
+Script: ```/data/joy/BBL/applications/xcpEngine/xcp_v05/utils/qualityWrapper```
 * this script is called from the command line
 * example call: $XCPEDIR/qualityWrapper -d </path/to/your/design/file.dsn> -S 3
 * this scripts creates the output in the same place that your design file produces its output
