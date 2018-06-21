@@ -49,7 +49,7 @@ Each subject-specific directory contains the following outputs:
 
 You can refer to examples of these images [here](https://github.com/PennBBL/pncReproc2015Scripts/wiki/PNC-Dico).
 
-## Visual Inspection
+## Quality assurance {@lbeard can you update this so have a combined CSV with b0Acquired, b0VisualQaExclude, b0Exclude)
 
 Each B0 map was visually inspected via the slicesdir command. Four subjects warranted exclusion as evidenced in ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```.
 
