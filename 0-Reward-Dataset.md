@@ -24,7 +24,7 @@ _note that as of @lbeard's second to last day, two RAVENS and XCP participants h
 
 ## XCP T1
 * [XCP T1 processing guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-XCP-Processing)
-* [XCP T1 QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-ANTs-QA-Procedure)
+* [XCP T1 QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-XCP-QA-Procedure)
 * Input: 489
 * Output: 489
 * Post-QA N: 483
