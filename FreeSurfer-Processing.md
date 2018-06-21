@@ -10,15 +10,15 @@ For a comprehensive overview of FreeSurfer processing, refer to [this page](http
 
 Some subjects had already been run using FreeSurfer on monstrum. These subjects were copied over to the reward freesurfer53 directory. The remaining subjects that were run on chead are included in this csv.
 
-* Subject list: ```/data/joy/BBL/projects/rewardAnalysisReproc/subjectLists/n198_needFS.csv```
+* Subject list: ```/data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/n198_needFS.csv```
 
 
 ### Processing 
 
 The remainder of subjects were run using FreeSurfer on chead. Both the these scripts live in ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/freesurfer```.
 
-* surf2grid.sh: wrapper script that specifies the subjects to be run using FreeSurfer 
-* freesurfer_grid_submission.sh: script submitted by the wrapper script that runs FreeSurfer on the subjects given by the wrapper script 
+* `surf2grid.sh`: wrapper script that specifies the subjects to be run using FreeSurfer 
+* `freesurfer_grid_submission.sh`: script submitted by the wrapper script that runs FreeSurfer on the subjects given by the wrapper script 
 
 **Requires**:
 
