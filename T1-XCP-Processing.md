@@ -19,7 +19,9 @@ Example command (to run XCP):
 
 A cohort file lists all of the subjects of interest that will run through the structural pipeline as a group. This csv consists of three columns: bblids, datexscanids, and path to raw T1 MPRAGE Images. The path to the cohort files is the command used to create a cohort file are listed here. 
 
-Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```. 
+Subjects were run in four cohorts: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort*.csv```.
+
+{@lbeard can you move this to the projects folders and update this path?} 
 
 Create cohort file: 
 ```
