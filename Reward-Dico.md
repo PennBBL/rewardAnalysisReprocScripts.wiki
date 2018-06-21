@@ -51,7 +51,7 @@ You can refer to examples of these images [here](https://github.com/PennBBL/pncR
 
 ## Visual Inspection
 
-Each B0 map was visually inspected via the slicesdir command. Two images (16467/*x5943 and 17794/*x7922) warranted exclusion as evidenced in ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```.
+Each B0 map was visually inspected via the slicesdir command. Four subjects warranted exclusion as evidenced in ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```.
 
 Exclusion csv: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/n445_rewardB0_exclude.csv```
 
