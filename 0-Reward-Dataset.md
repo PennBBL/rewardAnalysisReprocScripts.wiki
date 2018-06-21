@@ -13,6 +13,8 @@
 * Post-QA N: 488
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/freesurfer53```
 
+_note that as of @lbeard's second to last day, two RAVENS and XCP participants had not yet finished running-- hopefully can be updated in her final 24 hours so have 491 run/qa'd on all pipelines_
+
 ## Ravens
 * [Ravens processing & QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Ravens-Processing-&-QA)
 * Input: 489
