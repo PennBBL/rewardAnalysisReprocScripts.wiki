@@ -103,4 +103,4 @@ Brief: Visual inspection of subjects flagged in the distribution-based quantifie
 
     Non-excluded example: As subject 12073/*x2958 was flagged for JJLFVolROIFlag, it had a sum of 1 in the "sumOfFlags" column. Manually reviewing this subject resulted in the decision to not exclude, resulting in a "0"  "finalFlag column."
 
-Final N = 483, with a total of 6 subjects were flagged for final exclusion.
+Final N = 483, with a total of 6 subjects were excldued. {@lbeard can you update the last col to be `t1Exclude` like PNC, not `flag`}?
