@@ -67,7 +67,7 @@ Output: The n489 CT values can be found here on chead:
 
 **Correlation Values**
 
-Brief: Correlation values were concatenated from $bblid_$datexscanid_quality.csv files that are produced from the pipeline.
+Brief: Spatial correlation measures the alignment between the normalized brain and the template brain.  Spatial correlation values were concatenated from $bblid_$datexscanid_quality.csv files that are produced from the pipeline. 
 
 Script: ```/data/joy/BBL/applications/xcpEngine/utils/qualityWrapper```
 * this script is called from the command line
@@ -77,6 +77,8 @@ Script: ```/data/joy/BBL/applications/xcpEngine/utils/qualityWrapper```
 Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_norm_20180611.csv```
 
 ## Distribution-based flagging of quantified measures from pipeline output
+
+Brief: Each of the above measures-- JLF volume, JLF CT, global volumes from ANTsCT (i.e., CTVol), and the normalized spatial correlation-- was evaluated for outliers as in prior practice (i.e., the PNC).  As prior, any subject with values on any of the below +/- 2.5 SD was flagged for review.  See the PNC QA wiki for more details.  
 
 Script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/overallQAJLF.R```
 
@@ -89,7 +91,7 @@ Input measures: JLFVol, JLF_CT, CTVol, normCrossCorr
 Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/t1/output/n489_reward_QAFlags_Structural_final.csv```
 * this was merged with ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/eulerQA_20180611.csv``` to include the euler flag for each subject.
 
-## Manual review of images flagged by any outlier (including JLF or Euler)
+## Manual review of images flagged by any outlier (including all above measures and Euler)
 
 Brief: Visual inspection of subjects flagged in the distribution-based quantified measures. This resulted in the final exclusion of 6 subjects. 
 
