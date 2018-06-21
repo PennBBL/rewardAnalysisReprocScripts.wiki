@@ -1,5 +1,5 @@
 ## B0/T2*
-* [B0 processing & QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
+* [B0/T2* processing & QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Reward-Dico)
 * Input: 445
 * Output: 445
 * Post-QA N: 441
