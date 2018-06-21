@@ -49,12 +49,9 @@ Each subject-specific directory contains the following outputs:
 
 You can refer to examples of these images [here](https://github.com/PennBBL/pncReproc2015Scripts/wiki/PNC-Dico).
 
-## Quality assurance {@lbeard can you update this so have a combined CSV with b0Acquired, b0VisualQaExclude, b0Exclude)
+## Quality assurance 
 
-Each B0 map was visually inspected via the slicesdir command. Four subjects warranted exclusion as evidenced in ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```.
+Each B0 map was visually inspected via the slicesdir command. Four subjects warranted exclusion as evidenced in ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/slicesdir```. 
 
-Exclusion csv: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/n445_rewardB0_exclude.csv```
-
-Final N = 441. 
-
-445 subjects were run through b0. 4 removed for qa. Of the 489 with structural data, the 44 that do not have b0 output are documented here: `/data/jux/BBL/projects/rewardAnalysisReproc/subjectLists/n44_rewardb0_exclusion_comments.csv`
+After visual inspection, this file was created to mark which subjects should be excluded due to 1) not having a b0 acquired or 2) being removed based on visual inspection. The `b0Exclude` marks the final b0 status for that subject.
+* Final QA csv: `/data/jux/BBL/projects/rewardAnalysisReproc/qa/b0/reward_b0FinalExclude.csv`
