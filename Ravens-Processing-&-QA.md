@@ -62,7 +62,11 @@ Deformation Field from template to subject space: ${bblid}_${scanid}_deformation
 
 Template in subject space: ```${bblid}_${scanid}_templateInSubjectSpace.nii.gz```
 
-Mean GM values on cortical GM prior thresholded at 0.1: ```${bblid}_${scanid}_MeanGM_CT_RAVENS2.txt``` {@lbeard-- change this filename so does not include `ct`}
+Mean GM values on cortical GM prior thresholded at 0.1: ```${bblid}_${scanid}_MeanGM_CT_RAVENS2.txt```
+
+These values were used in QA below to find outliers.
+
+ {@lbeard-- change this filename so does not include `ct`}
 
 ## Post-Processing 
 
@@ -72,12 +76,12 @@ The output of the pipeline has the suffix ```${bblid}_${scanid}_RAVENS_2GM_2mm.n
 
 ## QA
 
-We also calculated the spatial correlation between the template in subject space and the extracted brain image for QA purposes. 
+Two automated measures were used to flag images for manual review: the mean GM ravens value and the spatial correlation between the template in subject space and the extracted brain image. 
 * script: [spatial corr code](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/output_Ravens_MeanGM_CT.sh)
 * output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/n489_Ravens_MeanCT.csv```
 
 **Code**:
-This [script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/generateQA_Ravens_meanCT.R) was then used to assess outliers. Outliers were determined as being +/- 2.5 SD from the mean. This resulted in the exclusion of 9 subjects (listed in the output file below).
+This [script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/generateQA_Ravens_meanCT.R) was then used to assess outliers. Outliers were determined as being +/- 2.5 SD from the mean for either ravens GM or spatial correlation. These participants were flagged for review and then excluded based on manual review.  This process resulted in the exclusion of 9 subjects (listed in the output file below).
 
 **Output**: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/ravens/n489_ravensQA.csv```
 
