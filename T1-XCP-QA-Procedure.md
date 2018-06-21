@@ -28,7 +28,7 @@ Output: ```/data/jux/BBL/projects/rewardAnalysisReproc/qa/freesurfer/euler_rewar
 
 ## AntsCT-JLF Intersection Image ##
 
-Brief: Creates a union of JLF and CT GM Mask.
+Brief: Creates a union of JLF and CT GM Mask. This applies the ANTsCT based brain mask to the JLF labels, as the JLF labels are felt to be over-inclusive and the ANTsCT based mask is more accurate. 
 
 Script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/createUnionJLFAndCTGMMask.sh```
 
