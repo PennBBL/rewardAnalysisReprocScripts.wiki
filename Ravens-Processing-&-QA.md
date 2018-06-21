@@ -1,6 +1,6 @@
 ## Overview
 
-RAVENS maps provide voxewlise estimates of volume, akin to VBM. Maps were generated for all subjects, using some of the output from the XCP pipeline. RAVENS maps are created using DRAMMS v1.4. RAVENS maps are created for GM, WM, and CSF. Note that maps in the data release are unsmoothed; smoothing should be performed as appropriate for each project.
+RAVENS maps provide voxewlise estimates of volume, akin to VBM. Maps were generated for all subjects, using teh atropos 3 class segmentation from the  XCP pipeline. RAVENS maps are created using DRAMMS v1.4. RAVENS maps are created for GM, WM, and CSF. Note that maps in the data release are unsmoothed; smoothing should be performed as appropriate for each project.
 
 ## Input
 
