@@ -47,7 +47,7 @@ For the following call each variable is defined as:
 
 ## Output
 
-Output path: ```/data/jux/BBL/studies/reward/processedData/structural/ravens```
+Output path: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
 The pipeline outputs generates the following:
 
