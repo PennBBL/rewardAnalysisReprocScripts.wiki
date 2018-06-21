@@ -12,7 +12,7 @@ Output: ```/data/joy/BBL/studies/reward/processedData/b0mapwT2star```
 
 All outputs were created using these two scripts (runB0Calc.sh & dico_b0calc_v4_afgr.sh):
 
-1. Call B0 script: ```/data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/b0/runB0Calc.sh```
+1. Call B0 script: ```/data/jux/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/dico/runB0Calc.sh```
 * This is a job submission wrapper that calls the B0 map creation script and sets parameters for creation.
 * Prior to calling the dico_b0calc_v4_afgr.sh script, this script carries out three functions:
     1. Convert the raw T1 to RPI orientation - this is performed with using the forceRPI.sh script, to ensure that both the extracted and raw image are in the correct orientation
