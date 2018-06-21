@@ -66,8 +66,6 @@ Mean GM values on cortical GM prior thresholded at 0.1: ```${bblid}_${scanid}_Me
 
 These values were used in QA below to find outliers.
 
- {@lbeard-- change this filename so does not include `ct`}
-
 ## Post-Processing 
 
 We resampled the Ravens GM map to 2mm isotropic space using the following script: [resampling script](https://github.com/PennBBL/rewardAnalysisReprocScripts/blob/master/ravens/resample_RavensMaps_2mm.sh)
