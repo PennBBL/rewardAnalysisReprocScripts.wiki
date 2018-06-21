@@ -59,6 +59,8 @@ JLF output for reward can be found here: ```/data/joy/BBL/studies/reward/process
 
 * Five subjects failed to run JLF and were re-submitted post-hoc: ```/data/joy/BBL/studies/reward/summaryScores/clinical/subjectLists/cohort_missing.csv```.
 
+{@lbeard-- also move this to project folder}
+
 * For the five that failed, the xcpEngine also had to be re-run to generate the "JLF_val_corticalThickness.1D" file: ```xcpEngine -d /data/joy/BBL/projects/rewardAnalysisReproc/rewardAnalysisReprocScripts/t1/struct_pipeline_Cohort_Missing_201705311006.dsn -m c -t```
 
 **Roiquant**
