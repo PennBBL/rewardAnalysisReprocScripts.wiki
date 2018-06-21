@@ -17,9 +17,9 @@ _note that as of @lbeard's second to last day, two RAVENS and XCP participants h
 
 ## Ravens
 * [Ravens processing & QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/Ravens-Processing-&-QA)
-* Input: 489
-* Output: 489
-* Post-QA N: 480
+* Input: 491
+* Output: 491
+* Post-QA N: 481
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
 ## XCP T1
