@@ -62,7 +62,7 @@ Deformation Field from template to subject space: ${bblid}_${scanid}_deformation
 
 Template in subject space: ```${bblid}_${scanid}_templateInSubjectSpace.nii.gz```
 
-Mean GM values on cortical GM prior thresholded at 0.1: ```${bblid}_${scanid}_MeanGM_CT_RAVENS2.txt```
+Mean GM values on cortical GM prior thresholded at 0.1: ```${bblid}_${scanid}_MeanGM_CT_RAVENS2.txt``` {@lbeard-- change this filename so does not include `ct`}
 
 ## Post-Processing 
 
