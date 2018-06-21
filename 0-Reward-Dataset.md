@@ -23,7 +23,7 @@ _note that as of @lbeard's second to last day, two RAVENS and XCP participants h
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
 ## XCP T1
-* [XCP T1 processing guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-ANTs-Processing)
+* [XCP T1 processing guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-XCP-Processing)
 * [XCP T1 QA guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-ANTs-QA-Procedure)
 * Input: 489
 * Output: 489
