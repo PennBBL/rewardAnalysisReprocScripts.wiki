@@ -20,7 +20,10 @@
 * Post-QA N: 480
 * Processed output: ```/data/joy/BBL/studies/reward/processedData/structural/ravens```
 
-_note that as of @lbeard's second to last day, two XCP participants had not yet finished running-- hopefully can be updated in her final 24 hours so have 491 run/qa'd on all pipelines_
+_note that as of @lbeard's second to last day, two XCP participants (bblid 18378 and 93274) had not yet finished running-- hopefully can be updated in her final 24 hours so have 491 run/qa'd on all pipelines_
+* output: `/data/jux/BBL/projects/rewardAnalysisReproc/xnatDownload2/t1output2`
+* design file: `/data/jux/BBL/projects/rewardAnalysisReproc/xnatDownload2/t1output2.dsn`
+* cohort file: `/data/jux/BBL/projects/rewardAnalysisReproc/xnatDownload2/n2_rewardT1_20180612.csv`
 
 ## XCP T1
 * [XCP T1 processing guide](https://github.com/PennBBL/rewardAnalysisReprocScripts/wiki/T1-XCP-Processing)
